@@ -1,0 +1,1001 @@
+Customer_ID,Age,Gender,Region,Tenure_Months,Contract_Type,Internet_Service,Payment_Method,Auto_Pay,Auto_Renew,Tech_Support,Streaming_Service,Paperless_Billing,Support_Tickets,Complaints,Late_Payments,Monthly_Charges_INR,Total_Charges_INR,Monthly_Usage_Hours,Satisfaction_Score,Discount_Received,Churn
+CUST20001,37,Male,South,18,Month-to-month,No internet,Electronic check,Yes,Yes,Yes,Yes,Yes,0,0,1,974,17770,57.4,2,No,No
+CUST20002,57,Female,North,13,Month-to-month,Fiber optic,UPI,No,No,No,No,Yes,3,0,0,1175,14685,45.4,3,No,Yes
+CUST20003,37,Male,West,6,One year,DSL,Credit card,Yes,No,Yes,No,No,1,0,0,1064,5851,46.8,2,No,No
+CUST20004,45,Male,North,56,Month-to-month,DSL,Bank transfer,Yes,Yes,No,Yes,Yes,0,2,0,1248,67797,50.0,1,No,No
+CUST20005,69,Female,East,61,One year,DSL,Credit card,No,Yes,No,No,No,0,0,2,1072,61919,41.2,5,No,No
+CUST20006,23,Male,East,59,Two year,No internet,UPI,No,No,No,No,Yes,1,1,0,695,40861,63.1,2,No,No
+CUST20007,20,Male,South,57,Month-to-month,DSL,UPI,Yes,Yes,Yes,Yes,No,1,0,4,1163,65485,31.0,1,No,No
+CUST20008,26,Female,East,6,Month-to-month,Fiber optic,Credit card,Yes,No,Yes,No,Yes,1,0,1,1422,7961,36.7,3,No,Yes
+CUST20009,44,Male,West,30,Month-to-month,DSL,UPI,Yes,No,Yes,No,Yes,0,0,1,1040,28395,49.6,2,No,No
+CUST20010,32,Female,South,45,Two year,DSL,Credit card,No,No,Yes,No,No,1,2,3,864,35223,51.9,5,No,No
+CUST20011,18,Other,East,11,Two year,DSL,Electronic check,Yes,No,No,Yes,Yes,0,0,0,1148,12736,48.2,2,No,No
+CUST20012,38,Female,South,33,Month-to-month,Fiber optic,UPI,Yes,No,No,Yes,No,2,0,0,1450,43305,39.6,2,No,Yes
+CUST20013,21,Female,South,25,Month-to-month,Fiber optic,Electronic check,Yes,Yes,Yes,No,No,2,2,1,1140,27609,51.2,4,No,Yes
+CUST20014,33,Female,North,10,Month-to-month,No internet,Electronic check,No,Yes,Yes,No,Yes,1,2,3,843,8070,36.8,2,No,Yes
+CUST20015,50,Male,East,12,Month-to-month,Fiber optic,Electronic check,No,No,Yes,Yes,Yes,0,1,1,1476,18105,29.0,4,Yes,Yes
+CUST20016,39,Female,North,8,Two year,Fiber optic,Credit card,No,No,No,No,Yes,1,0,2,1188,8750,61.3,5,Yes,Yes
+CUST20017,42,Male,North,34,Month-to-month,DSL,Bank transfer,No,Yes,No,No,No,0,0,2,1028,33532,33.5,1,Yes,No
+CUST20018,54,Male,West,67,Two year,No internet,Bank transfer,No,No,No,No,Yes,0,0,0,558,35257,44.4,1,Yes,No
+CUST20019,59,Male,West,30,Month-to-month,No internet,Electronic check,Yes,No,Yes,Yes,Yes,2,2,2,950,26574,34.6,4,Yes,Yes
+CUST20020,43,Female,West,29,Two year,No internet,Bank transfer,Yes,No,No,No,Yes,3,0,0,575,17125,64.8,3,No,No
+CUST20021,45,Other,South,5,One year,Fiber optic,UPI,No,No,Yes,No,Yes,0,0,1,966,4867,56.2,3,No,No
+CUST20022,35,Female,West,20,Month-to-month,DSL,UPI,Yes,No,Yes,No,No,3,1,1,1191,21467,26.7,2,No,Yes
+CUST20023,46,Female,East,42,Month-to-month,DSL,Electronic check,Yes,No,No,No,Yes,2,0,2,1162,48245,36.2,1,No,Yes
+CUST20024,67,Female,South,8,Two year,Fiber optic,UPI,No,Yes,Yes,Yes,No,1,1,0,1170,9486,30.4,3,Yes,No
+CUST20025,49,Female,North,41,Month-to-month,Fiber optic,Credit card,Yes,Yes,Yes,Yes,Yes,1,0,0,1662,64207,46.0,2,No,No
+CUST20026,69,Male,South,34,One year,DSL,Electronic check,No,Yes,Yes,Yes,No,1,0,3,1227,42283,46.0,3,No,No
+CUST20027,60,Male,South,53,Two year,DSL,Credit card,No,No,No,No,Yes,0,1,0,690,33255,55.3,3,Yes,No
+CUST20028,59,Female,South,53,Two year,DSL,Electronic check,No,No,Yes,No,Yes,0,1,1,871,42056,28.7,2,No,No
+CUST20029,38,Female,West,21,Month-to-month,No internet,Bank transfer,No,No,Yes,No,No,2,0,2,1140,22764,29.1,5,No,Yes
+CUST20030,51,Male,East,12,One year,Fiber optic,Bank transfer,Yes,No,Yes,No,No,3,1,0,1200,14551,59.0,5,Yes,No
+CUST20031,56,Male,East,35,Month-to-month,DSL,Bank transfer,Yes,No,No,Yes,Yes,1,1,2,1252,44974,23.7,2,Yes,Yes
+CUST20032,35,Female,South,24,One year,Fiber optic,UPI,Yes,No,No,No,Yes,1,2,0,1246,29637,53.9,1,No,Yes
+CUST20033,52,Other,East,63,Month-to-month,DSL,UPI,No,Yes,Yes,Yes,Yes,1,2,0,1277,78437,44.2,4,Yes,No
+CUST20034,61,Female,South,47,One year,DSL,Credit card,No,No,No,Yes,No,2,0,0,1029,44898,25.0,2,No,No
+CUST20035,21,Female,South,29,Month-to-month,Fiber optic,Credit card,No,Yes,No,No,Yes,2,0,0,1147,30666,50.3,2,No,No
+CUST20036,20,Male,East,18,Month-to-month,Fiber optic,Electronic check,Yes,Yes,No,Yes,No,0,2,1,1555,26972,21.5,1,No,Yes
+CUST20037,40,Female,South,25,Month-to-month,No internet,Electronic check,Yes,Yes,Yes,Yes,No,1,0,2,1035,24822,89.0,1,No,No
+CUST20038,34,Female,North,8,Month-to-month,No internet,UPI,No,Yes,Yes,No,Yes,1,0,1,655,4744,58.4,1,No,Yes
+CUST20039,51,Male,North,70,One year,Fiber optic,Bank transfer,No,No,No,No,No,0,0,0,1319,85447,30.6,5,Yes,No
+CUST20040,70,Male,West,38,Month-to-month,DSL,UPI,Yes,Yes,No,Yes,Yes,0,0,0,1205,43844,39.8,4,No,No
+CUST20041,37,Female,East,4,One year,DSL,Credit card,No,Yes,No,Yes,No,3,2,0,992,3771,34.1,2,No,Yes
+CUST20042,69,Other,South,18,Month-to-month,Fiber optic,Credit card,Yes,Yes,No,Yes,No,1,0,1,1312,21653,42.0,4,No,No
+CUST20043,44,Male,East,41,One year,DSL,Electronic check,No,No,Yes,Yes,Yes,0,0,1,1260,48661,45.1,5,No,No
+CUST20044,21,Female,South,12,Two year,DSL,Credit card,Yes,No,No,No,Yes,2,0,1,851,9231,49.9,3,Yes,Yes
+CUST20045,53,Male,North,23,Month-to-month,No internet,Electronic check,No,Yes,Yes,Yes,Yes,1,0,1,887,19329,31.3,3,No,Yes
+CUST20046,33,Female,South,19,Month-to-month,Fiber optic,Electronic check,No,Yes,No,Yes,No,1,0,1,1332,25647,26.5,5,Yes,Yes
+CUST20047,34,Female,West,41,Month-to-month,No internet,Credit card,No,No,No,No,No,1,0,0,942,36243,53.2,3,No,Yes
+CUST20048,61,Male,South,5,Month-to-month,No internet,Credit card,No,Yes,No,No,Yes,2,0,2,951,4577,29.5,2,Yes,Yes
+CUST20049,70,Female,West,7,Month-to-month,No internet,Electronic check,Yes,Yes,No,Yes,Yes,0,0,0,1057,6850,46.4,4,Yes,Yes
+CUST20050,47,Male,South,38,Month-to-month,Fiber optic,Electronic check,No,No,No,No,Yes,3,2,0,1354,48491,32.0,3,No,Yes
+CUST20051,23,Female,West,10,Month-to-month,Fiber optic,Credit card,No,Yes,No,No,Yes,1,0,2,1331,13254,48.0,2,No,Yes
+CUST20052,36,Male,South,34,Month-to-month,Fiber optic,Bank transfer,No,No,No,Yes,No,0,1,2,1519,50542,58.8,2,No,Yes
+CUST20053,45,Female,East,6,Month-to-month,DSL,UPI,No,Yes,Yes,No,Yes,0,2,0,1188,6988,38.0,1,No,No
+CUST20054,55,Male,North,59,One year,No internet,UPI,Yes,Yes,No,No,Yes,1,0,1,824,48541,25.7,1,No,Yes
+CUST20055,57,Female,West,59,Month-to-month,DSL,Bank transfer,No,No,No,No,Yes,3,1,1,1166,67688,43.8,2,No,Yes
+CUST20056,38,Male,South,3,Two year,DSL,Electronic check,Yes,Yes,No,Yes,Yes,2,0,0,1119,3060,25.7,1,No,No
+CUST20057,53,Male,North,12,One year,DSL,Electronic check,No,Yes,No,No,Yes,1,1,0,1108,12628,53.0,3,No,Yes
+CUST20058,23,Female,North,17,Month-to-month,DSL,Credit card,No,No,Yes,No,No,1,0,0,1144,17510,62.0,1,No,No
+CUST20059,54,Male,East,69,One year,No internet,Credit card,No,No,No,Yes,No,1,0,2,798,56600,17.2,5,No,No
+CUST20060,25,Female,North,24,Two year,DSL,Electronic check,No,No,Yes,No,Yes,0,0,0,734,16999,41.2,4,No,No
+CUST20061,65,Female,West,34,Two year,No internet,Credit card,No,Yes,Yes,No,Yes,2,0,0,601,18938,39.2,4,Yes,No
+CUST20062,50,Female,South,3,Month-to-month,No internet,UPI,Yes,No,Yes,No,Yes,0,0,0,762,2090,41.5,3,Yes,No
+CUST20063,26,Female,South,42,Month-to-month,DSL,Electronic check,No,Yes,Yes,No,Yes,1,0,0,1087,42185,33.0,3,No,Yes
+CUST20064,67,Male,West,24,Month-to-month,DSL,UPI,No,Yes,No,No,Yes,1,0,1,1119,25832,81.0,4,No,No
+CUST20065,69,Female,South,45,Month-to-month,Fiber optic,UPI,Yes,No,No,No,No,3,1,0,1414,63923,31.2,2,No,Yes
+CUST20066,56,Male,West,2,Month-to-month,DSL,UPI,Yes,Yes,No,No,Yes,0,1,0,1406,2631,69.9,2,No,No
+CUST20067,46,Male,North,16,One year,DSL,Bank transfer,No,Yes,Yes,Yes,Yes,2,1,1,1061,16017,33.9,3,Yes,No
+CUST20068,43,Female,North,42,One year,Fiber optic,Credit card,Yes,Yes,Yes,Yes,No,2,0,0,1431,60874,50.4,1,No,No
+CUST20069,50,Male,North,10,Month-to-month,Fiber optic,Credit card,No,No,Yes,Yes,No,1,0,0,1464,14024,38.6,5,No,Yes
+CUST20070,25,Other,East,31,Two year,Fiber optic,UPI,No,Yes,Yes,Yes,Yes,1,1,0,1268,39088,43.7,4,No,No
+CUST20071,69,Male,South,56,Month-to-month,No internet,Bank transfer,No,Yes,Yes,No,Yes,3,0,0,974,50447,61.8,4,No,Yes
+CUST20072,36,Male,East,49,Month-to-month,DSL,Electronic check,Yes,Yes,No,Yes,No,0,0,1,1229,57413,19.4,1,No,Yes
+CUST20073,33,Male,East,50,Month-to-month,DSL,Bank transfer,No,No,No,No,Yes,1,0,1,1203,57244,48.9,2,No,Yes
+CUST20074,58,Male,East,21,One year,DSL,Credit card,No,Yes,No,Yes,Yes,2,0,6,1104,21635,44.5,5,No,No
+CUST20075,22,Male,West,17,Month-to-month,Fiber optic,UPI,No,No,No,No,Yes,3,0,0,1365,21708,48.3,5,Yes,Yes
+CUST20076,48,Male,East,13,Two year,Fiber optic,UPI,No,No,No,No,Yes,1,0,1,1138,13335,67.7,1,No,Yes
+CUST20077,49,Female,South,35,Two year,Fiber optic,Credit card,Yes,No,No,No,No,0,0,0,1185,42055,59.3,3,Yes,No
+CUST20078,70,Female,East,9,Month-to-month,DSL,Credit card,No,No,No,No,Yes,0,1,3,1100,9530,55.4,2,Yes,Yes
+CUST20079,60,Other,East,15,Month-to-month,No internet,Bank transfer,No,No,No,Yes,No,1,1,0,1082,14781,43.1,2,No,No
+CUST20080,46,Female,South,16,One year,DSL,Electronic check,No,No,No,Yes,No,2,2,2,1252,19005,49.7,3,No,Yes
+CUST20081,67,Male,North,53,Month-to-month,DSL,Bank transfer,No,No,No,Yes,Yes,3,0,0,1305,63453,46.2,2,No,No
+CUST20082,62,Male,North,63,Month-to-month,Fiber optic,Electronic check,Yes,Yes,No,Yes,Yes,2,1,1,1452,84633,40.9,3,No,Yes
+CUST20083,47,Male,West,51,One year,Fiber optic,UPI,Yes,No,No,No,Yes,0,3,1,1067,51489,71.3,5,No,No
+CUST20084,33,Female,East,30,Month-to-month,No internet,Electronic check,No,Yes,No,No,No,1,0,2,859,25879,53.3,4,No,Yes
+CUST20085,34,Male,East,31,One year,DSL,Electronic check,No,Yes,No,No,No,5,1,0,1028,29797,65.1,4,Yes,Yes
+CUST20086,28,Male,West,17,Month-to-month,No internet,Bank transfer,No,Yes,No,Yes,No,1,0,1,914,14238,38.8,3,No,Yes
+CUST20087,50,Female,South,12,Month-to-month,DSL,Bank transfer,Yes,Yes,No,Yes,No,1,0,3,1275,15557,27.2,5,Yes,No
+CUST20088,23,Female,North,13,Month-to-month,DSL,Electronic check,No,No,No,No,No,6,1,4,1215,14556,28.9,5,No,Yes
+CUST20089,35,Male,South,69,Two year,DSL,Credit card,Yes,No,No,No,Yes,2,1,0,1046,66703,22.6,5,No,No
+CUST20090,33,Female,West,3,Month-to-month,Fiber optic,Bank transfer,No,Yes,No,Yes,No,3,0,0,1450,4463,62.3,3,No,Yes
+CUST20091,64,Other,East,67,One year,Fiber optic,UPI,No,No,Yes,Yes,Yes,0,2,1,1295,86013,51.2,1,Yes,No
+CUST20092,40,Female,East,61,Two year,DSL,Bank transfer,No,No,No,No,Yes,1,0,1,1065,63447,60.5,5,No,No
+CUST20093,27,Male,North,16,Two year,Fiber optic,UPI,Yes,No,No,No,Yes,2,0,0,1120,17755,61.1,3,Yes,No
+CUST20094,44,Female,West,23,Month-to-month,DSL,UPI,No,No,Yes,No,Yes,1,0,0,1158,26226,33.1,3,No,No
+CUST20095,37,Female,South,17,Month-to-month,DSL,Bank transfer,Yes,Yes,Yes,Yes,Yes,2,1,1,1296,22334,28.6,4,No,No
+CUST20096,41,Female,South,5,One year,Fiber optic,UPI,No,No,No,Yes,No,0,0,1,1559,7896,53.2,4,No,No
+CUST20097,63,Male,West,28,One year,No internet,UPI,Yes,Yes,No,Yes,Yes,2,0,2,1019,27627,24.9,4,No,No
+CUST20098,61,Other,South,59,Month-to-month,DSL,Bank transfer,No,Yes,No,No,Yes,1,1,0,1231,67033,43.8,4,No,No
+CUST20099,49,Male,North,70,Two year,Fiber optic,Electronic check,No,No,Yes,Yes,Yes,1,1,1,1251,88885,24.7,2,Yes,No
+CUST20100,43,Male,West,13,Month-to-month,No internet,Electronic check,Yes,Yes,Yes,Yes,Yes,0,0,2,1074,12587,35.4,3,No,Yes
+CUST20101,23,Male,South,31,One year,DSL,UPI,No,No,Yes,Yes,Yes,3,0,0,1257,37333,31.4,3,Yes,No
+CUST20102,28,Female,South,44,Two year,No internet,Bank transfer,No,Yes,No,No,No,1,0,1,711,29757,52.5,4,No,No
+CUST20103,54,Male,South,45,Two year,No internet,UPI,No,No,No,Yes,Yes,1,1,0,685,30978,39.9,1,Yes,No
+CUST20104,63,Male,East,22,One year,DSL,UPI,No,Yes,No,Yes,No,0,3,2,1197,24770,47.0,3,No,Yes
+CUST20105,65,Female,South,23,Month-to-month,No internet,Bank transfer,Yes,No,No,No,Yes,0,0,0,910,20770,58.8,4,No,Yes
+CUST20106,69,Male,South,51,Month-to-month,DSL,Credit card,No,Yes,No,No,No,2,0,1,1262,58417,45.8,1,Yes,No
+CUST20107,39,Male,East,20,One year,Fiber optic,Bank transfer,Yes,Yes,Yes,No,Yes,3,0,0,1196,24334,59.2,1,Yes,No
+CUST20108,33,Male,East,22,Month-to-month,DSL,Bank transfer,No,No,No,No,No,0,1,0,1132,22942,79.6,3,No,Yes
+CUST20109,67,Male,East,71,Month-to-month,Fiber optic,Electronic check,Yes,Yes,Yes,No,No,2,0,1,1364,95002,20.6,3,Yes,Yes
+CUST20110,19,Male,West,38,Month-to-month,DSL,Electronic check,No,No,No,No,Yes,4,2,1,1115,39267,30.1,5,No,Yes
+CUST20111,55,Female,West,33,One year,No internet,UPI,No,Yes,No,Yes,Yes,1,0,2,883,28922,45.6,2,No,No
+CUST20112,43,Male,East,72,Two year,No internet,Bank transfer,No,No,No,Yes,Yes,2,0,1,839,55563,30.0,3,No,No
+CUST20113,32,Male,East,54,Two year,DSL,UPI,Yes,Yes,Yes,Yes,No,4,0,1,1044,53327,47.9,5,Yes,No
+CUST20114,30,Male,South,46,Month-to-month,Fiber optic,Bank transfer,No,Yes,No,Yes,Yes,2,1,1,1421,59220,81.2,1,No,Yes
+CUST20115,60,Female,South,64,Two year,DSL,Bank transfer,No,Yes,No,No,Yes,2,1,0,1092,66241,28.3,5,No,No
+CUST20116,38,Female,East,22,Month-to-month,DSL,Bank transfer,No,No,Yes,Yes,No,2,0,2,1345,27374,60.0,2,No,No
+CUST20117,29,Female,East,43,One year,Fiber optic,Bank transfer,No,Yes,No,Yes,Yes,0,0,1,1334,51675,62.9,1,No,No
+CUST20118,31,Female,East,12,Month-to-month,DSL,Credit card,Yes,Yes,No,No,Yes,1,1,0,1308,14629,38.5,5,Yes,No
+CUST20119,52,Male,West,47,Month-to-month,DSL,UPI,No,No,Yes,Yes,Yes,1,0,1,1367,59268,79.9,4,No,No
+CUST20120,24,Male,North,47,Two year,Fiber optic,Bank transfer,No,Yes,Yes,No,No,0,1,0,1209,56487,27.2,1,Yes,No
+CUST20121,64,Male,East,7,Month-to-month,DSL,Bank transfer,No,No,Yes,No,Yes,1,0,0,1078,7214,42.3,2,No,No
+CUST20122,56,Female,West,12,One year,Fiber optic,UPI,Yes,No,No,No,Yes,0,0,0,1165,13947,35.8,3,No,No
+CUST20123,18,Female,North,2,One year,Fiber optic,Bank transfer,No,No,No,Yes,Yes,1,2,0,1336,2593,49.5,5,Yes,No
+CUST20124,22,Male,South,11,Two year,Fiber optic,Bank transfer,Yes,No,Yes,Yes,Yes,1,1,0,1088,12146,52.0,4,Yes,No
+CUST20125,52,Female,West,37,Two year,DSL,UPI,No,Yes,Yes,No,Yes,1,1,1,989,34113,7.8,4,No,No
+CUST20126,56,Male,East,2,Month-to-month,Fiber optic,Electronic check,Yes,Yes,Yes,Yes,No,2,1,2,1407,2789,34.7,1,No,Yes
+CUST20127,67,Male,North,48,One year,Fiber optic,UPI,Yes,Yes,Yes,No,Yes,1,0,3,1207,59161,17.9,3,No,No
+CUST20128,65,Male,East,27,Two year,Fiber optic,Bank transfer,No,Yes,Yes,Yes,Yes,3,0,0,1222,30606,60.8,5,No,No
+CUST20129,40,Female,East,55,One year,Fiber optic,Credit card,Yes,No,Yes,Yes,No,0,0,1,1435,73213,25.6,2,No,No
+CUST20130,41,Male,North,4,Two year,Fiber optic,Bank transfer,No,No,No,No,No,0,1,1,1341,5418,34.5,5,No,No
+CUST20131,52,Male,South,21,Month-to-month,DSL,Credit card,Yes,No,No,Yes,Yes,3,1,2,1203,24149,55.4,5,No,No
+CUST20132,68,Male,East,22,Month-to-month,DSL,Electronic check,Yes,No,Yes,No,Yes,1,1,2,1197,24923,36.1,1,No,Yes
+CUST20133,29,Male,West,5,Month-to-month,Fiber optic,Credit card,No,Yes,Yes,Yes,Yes,0,0,0,1433,6588,23.7,3,No,No
+CUST20134,69,Male,East,8,Month-to-month,DSL,UPI,No,No,No,No,No,1,0,1,1073,8195,24.3,4,No,Yes
+CUST20135,43,Male,West,17,Month-to-month,No internet,Credit card,Yes,No,No,Yes,Yes,0,1,0,1312,21585,48.3,3,Yes,Yes
+CUST20136,19,Female,East,17,Month-to-month,DSL,UPI,Yes,Yes,Yes,Yes,No,3,0,1,1302,19939,14.1,1,No,No
+CUST20137,58,Male,South,25,Month-to-month,Fiber optic,Electronic check,Yes,No,No,Yes,Yes,1,1,0,1480,33936,77.4,2,Yes,Yes
+CUST20138,62,Male,East,27,One year,Fiber optic,Bank transfer,No,Yes,No,Yes,Yes,1,1,2,1453,35323,27.8,3,No,Yes
+CUST20139,39,Male,North,53,Month-to-month,Fiber optic,UPI,Yes,Yes,No,No,Yes,1,0,1,1148,57358,55.3,1,No,No
+CUST20140,25,Female,West,21,One year,No internet,Electronic check,No,No,No,No,Yes,2,1,0,734,15821,38.7,2,Yes,Yes
+CUST20141,20,Male,South,27,One year,DSL,Bank transfer,Yes,No,No,No,No,2,3,0,938,23236,45.9,4,Yes,Yes
+CUST20142,52,Male,South,24,One year,Fiber optic,Electronic check,Yes,Yes,No,No,Yes,2,0,1,1101,23944,25.2,1,Yes,No
+CUST20143,49,Female,East,47,Month-to-month,DSL,Bank transfer,Yes,Yes,Yes,Yes,No,1,2,0,1133,50351,52.2,4,Yes,No
+CUST20144,18,Male,West,35,Month-to-month,Fiber optic,Credit card,No,No,No,Yes,Yes,0,1,1,1459,51653,52.9,4,No,No
+CUST20145,67,Female,East,51,Two year,Fiber optic,Credit card,No,Yes,No,Yes,Yes,3,1,2,1177,60148,34.8,1,No,Yes
+CUST20146,70,Female,East,7,One year,No internet,Credit card,No,No,No,Yes,Yes,0,1,1,841,5851,62.7,4,Yes,No
+CUST20147,60,Female,West,55,Month-to-month,Fiber optic,Credit card,Yes,Yes,No,Yes,No,2,0,0,1284,69975,11.0,2,No,No
+CUST20148,69,Female,South,45,One year,DSL,Bank transfer,No,No,No,No,Yes,1,0,0,1019,44411,31.8,2,Yes,No
+CUST20149,43,Male,North,61,Month-to-month,Fiber optic,Credit card,Yes,Yes,No,Yes,Yes,1,1,0,1507,83287,36.7,1,No,Yes
+CUST20150,34,Male,South,15,Two year,No internet,Bank transfer,No,Yes,No,No,Yes,2,0,0,1000,14244,47.4,1,No,No
+CUST20151,37,Male,South,52,One year,Fiber optic,Electronic check,Yes,No,No,No,No,0,0,1,1123,56604,43.9,2,Yes,No
+CUST20152,58,Female,West,58,Month-to-month,No internet,Credit card,No,Yes,No,Yes,No,1,0,2,966,53142,17.2,1,No,Yes
+CUST20153,56,Female,East,52,Month-to-month,No internet,UPI,Yes,No,Yes,No,Yes,0,0,1,1010,52809,44.5,1,No,No
+CUST20154,57,Male,South,14,Two year,No internet,Electronic check,Yes,Yes,Yes,No,Yes,0,1,0,656,9102,42.6,2,No,No
+CUST20155,64,Male,South,15,Month-to-month,Fiber optic,Electronic check,No,No,Yes,No,No,3,0,1,1279,19672,51.1,5,No,Yes
+CUST20156,18,Male,South,38,Two year,Fiber optic,Electronic check,Yes,Yes,No,Yes,Yes,1,1,0,1225,45729,54.1,3,No,Yes
+CUST20157,46,Female,East,72,Month-to-month,Fiber optic,UPI,No,No,Yes,No,Yes,0,0,1,1153,83652,5.4,1,No,No
+CUST20158,53,Male,South,14,Two year,DSL,UPI,Yes,No,No,Yes,Yes,2,0,0,1136,15907,47.6,4,No,No
+CUST20159,54,Male,South,3,Two year,Fiber optic,Bank transfer,No,No,No,No,No,1,1,0,1000,2984,70.8,3,No,No
+CUST20160,33,Male,East,66,Month-to-month,DSL,Bank transfer,Yes,Yes,Yes,No,Yes,2,0,1,1070,66496,4.6,2,No,Yes
+CUST20161,48,Male,North,72,Two year,DSL,Electronic check,Yes,Yes,Yes,No,Yes,0,1,0,946,67533,35.4,3,No,No
+CUST20162,35,Male,East,70,One year,DSL,Credit card,No,No,Yes,No,No,1,0,2,1230,88158,26.0,4,No,No
+CUST20163,32,Male,North,20,Month-to-month,Fiber optic,Electronic check,No,No,Yes,Yes,No,2,1,0,1310,23777,29.5,5,No,Yes
+CUST20164,26,Male,East,40,One year,Fiber optic,UPI,No,Yes,Yes,No,Yes,2,0,0,1248,45321,22.5,2,No,No
+CUST20165,20,Male,North,64,Month-to-month,DSL,Bank transfer,No,Yes,Yes,Yes,Yes,1,0,1,1181,68278,42.4,1,No,No
+CUST20166,64,Male,East,10,Month-to-month,DSL,UPI,No,Yes,Yes,No,Yes,1,0,1,1078,10981,41.1,2,No,No
+CUST20167,22,Female,East,41,One year,Fiber optic,UPI,No,No,No,No,Yes,0,3,1,1241,46802,55.8,4,No,No
+CUST20168,42,Male,East,7,Month-to-month,No internet,Bank transfer,No,No,No,No,No,1,0,0,960,6197,33.5,2,Yes,No
+CUST20169,39,Female,West,54,Month-to-month,DSL,UPI,Yes,No,Yes,Yes,Yes,0,1,0,986,51275,31.0,2,No,No
+CUST20170,58,Male,South,35,Two year,Fiber optic,Electronic check,Yes,No,Yes,Yes,Yes,2,0,1,1274,43557,27.4,1,No,No
+CUST20171,18,Female,West,22,One year,No internet,Electronic check,No,No,Yes,Yes,Yes,1,0,3,882,18588,31.6,3,No,Yes
+CUST20172,53,Male,East,39,Month-to-month,Fiber optic,Credit card,No,Yes,Yes,Yes,No,0,0,1,1406,52381,66.4,4,No,No
+CUST20173,66,Male,North,34,Month-to-month,DSL,Credit card,No,Yes,No,Yes,No,1,1,0,1036,33343,54.3,1,No,Yes
+CUST20174,29,Female,North,61,Month-to-month,Fiber optic,Credit card,Yes,Yes,No,No,Yes,1,1,0,1220,71508,32.3,3,No,No
+CUST20175,54,Female,North,32,One year,Fiber optic,Electronic check,No,No,Yes,Yes,No,1,0,2,1368,42915,49.9,1,No,Yes
+CUST20176,49,Male,South,40,Month-to-month,Fiber optic,Credit card,No,Yes,No,Yes,No,0,0,1,1550,56276,38.3,3,Yes,Yes
+CUST20177,63,Other,East,15,One year,No internet,Electronic check,Yes,No,No,Yes,No,1,2,3,943,14263,59.3,2,No,No
+CUST20178,67,Female,West,16,Month-to-month,DSL,Electronic check,No,Yes,Yes,No,Yes,2,0,1,1057,16828,22.8,2,No,Yes
+CUST20179,32,Female,South,42,Month-to-month,DSL,Electronic check,No,Yes,No,Yes,Yes,3,0,1,1077,42587,25.2,1,No,Yes
+CUST20180,45,Male,West,30,Two year,Fiber optic,Bank transfer,No,No,No,No,Yes,5,0,2,1322,35886,16.2,2,Yes,No
+CUST20181,25,Male,North,48,One year,DSL,UPI,No,No,No,No,Yes,1,1,0,972,43870,59.9,1,No,No
+CUST20182,32,Female,East,6,Month-to-month,DSL,Credit card,No,No,Yes,No,Yes,2,0,1,1043,6256,63.1,5,Yes,No
+CUST20183,51,Male,North,23,Month-to-month,DSL,Credit card,No,No,Yes,Yes,Yes,0,1,0,1137,24060,54.4,1,No,Yes
+CUST20184,31,Male,West,13,One year,No internet,UPI,Yes,No,No,Yes,No,2,1,0,815,10849,63.5,5,Yes,Yes
+CUST20185,40,Male,West,22,Month-to-month,Fiber optic,UPI,Yes,Yes,Yes,No,No,1,1,1,1118,23487,48.7,3,Yes,No
+CUST20186,30,Male,South,30,Two year,DSL,Electronic check,Yes,Yes,No,No,Yes,1,0,0,1009,28826,35.3,2,No,No
+CUST20187,30,Female,North,24,Month-to-month,DSL,Bank transfer,Yes,No,Yes,Yes,Yes,0,0,0,1401,34102,54.0,4,No,No
+CUST20188,22,Male,North,32,Month-to-month,DSL,UPI,Yes,Yes,No,No,Yes,1,1,3,1068,34376,18.7,3,Yes,Yes
+CUST20189,48,Male,West,21,Month-to-month,DSL,Bank transfer,No,No,Yes,No,No,0,0,2,962,19310,31.4,4,No,Yes
+CUST20190,33,Male,East,36,Month-to-month,Fiber optic,Bank transfer,No,Yes,No,Yes,Yes,3,0,0,1367,48534,40.5,5,No,Yes
+CUST20191,23,Male,South,22,One year,Fiber optic,Credit card,No,Yes,Yes,No,Yes,3,0,0,1186,25278,36.5,4,No,No
+CUST20192,50,Male,North,29,Month-to-month,Fiber optic,UPI,Yes,No,No,No,No,0,1,2,1218,34733,79.8,4,No,No
+CUST20193,70,Female,East,21,Month-to-month,Fiber optic,Bank transfer,No,No,No,No,Yes,1,2,0,1397,28220,46.7,3,No,Yes
+CUST20194,56,Female,East,14,Month-to-month,DSL,UPI,No,Yes,No,Yes,Yes,1,0,0,1226,16004,43.7,3,No,No
+CUST20195,58,Female,East,48,Month-to-month,No internet,Electronic check,No,No,Yes,Yes,Yes,0,1,3,909,41335,48.4,5,Yes,No
+CUST20196,32,Male,West,22,Month-to-month,No internet,Credit card,No,No,Yes,No,Yes,3,0,0,706,14738,8.4,2,Yes,Yes
+CUST20197,62,Female,West,43,Month-to-month,Fiber optic,UPI,No,No,Yes,No,Yes,2,0,4,1224,54196,17.1,4,No,Yes
+CUST20198,41,Female,South,61,One year,DSL,UPI,No,No,Yes,Yes,Yes,3,0,0,1027,59617,27.9,4,No,No
+CUST20199,34,Female,South,68,Month-to-month,Fiber optic,Electronic check,No,Yes,Yes,Yes,Yes,0,0,1,1363,92179,36.9,2,Yes,No
+CUST20200,49,Female,North,63,One year,Fiber optic,Bank transfer,Yes,Yes,Yes,Yes,Yes,0,0,1,1385,84758,47.5,4,No,No
+CUST20201,24,Male,East,30,One year,Fiber optic,Electronic check,Yes,No,Yes,Yes,Yes,2,0,2,1284,35024,23.6,2,Yes,Yes
+CUST20202,50,Female,North,22,One year,DSL,Credit card,Yes,Yes,No,Yes,Yes,0,1,0,1103,21868,30.9,1,No,No
+CUST20203,62,Female,East,14,Two year,DSL,Bank transfer,No,Yes,Yes,No,Yes,1,2,1,766,10011,54.0,3,No,No
+CUST20204,67,Female,East,67,Month-to-month,No internet,Electronic check,Yes,Yes,Yes,No,Yes,0,1,2,823,52190,33.3,2,No,No
+CUST20205,45,Male,West,20,Month-to-month,DSL,Electronic check,Yes,No,Yes,No,Yes,2,0,4,1207,23262,54.5,5,Yes,Yes
+CUST20206,65,Male,West,57,One year,Fiber optic,UPI,Yes,Yes,Yes,Yes,No,0,0,1,1296,73330,31.2,2,Yes,No
+CUST20207,40,Female,East,27,Month-to-month,No internet,UPI,Yes,No,Yes,Yes,Yes,2,1,0,894,23829,44.7,4,No,Yes
+CUST20208,23,Male,South,3,One year,Fiber optic,Credit card,No,No,No,Yes,No,1,0,0,1252,3434,20.8,2,No,No
+CUST20209,20,Male,South,50,One year,No internet,UPI,No,No,Yes,No,No,0,1,0,763,35484,30.0,1,Yes,No
+CUST20210,18,Male,West,18,Month-to-month,DSL,Electronic check,No,Yes,Yes,Yes,Yes,0,1,2,1258,20413,39.8,4,Yes,No
+CUST20211,57,Female,North,70,Two year,Fiber optic,Electronic check,Yes,No,No,No,No,3,0,2,994,63396,40.0,1,No,No
+CUST20212,52,Male,North,22,Month-to-month,DSL,UPI,Yes,No,No,Yes,Yes,1,1,1,1342,30239,55.9,1,No,Yes
+CUST20213,45,Male,East,35,Month-to-month,Fiber optic,UPI,Yes,Yes,No,Yes,Yes,1,2,0,1318,43377,14.0,2,No,Yes
+CUST20214,46,Male,East,22,Month-to-month,DSL,Credit card,Yes,No,No,No,Yes,0,1,2,1155,24810,33.3,4,No,No
+CUST20215,62,Female,North,2,Two year,Fiber optic,Bank transfer,Yes,No,No,Yes,No,1,0,0,1166,2257,41.4,2,No,Yes
+CUST20216,55,Female,East,29,Month-to-month,DSL,Bank transfer,Yes,No,No,No,Yes,1,0,0,986,29241,37.7,5,No,Yes
+CUST20217,33,Female,North,48,Month-to-month,Fiber optic,UPI,Yes,No,No,Yes,Yes,3,1,1,1560,69062,55.3,4,No,No
+CUST20218,33,Female,South,14,Month-to-month,No internet,Bank transfer,No,No,No,Yes,Yes,1,0,0,1107,14572,32.4,4,No,No
+CUST20219,60,Male,South,31,Month-to-month,No internet,Credit card,Yes,Yes,No,Yes,Yes,1,0,1,999,29302,36.6,1,No,Yes
+CUST20220,53,Female,West,32,Month-to-month,Fiber optic,Credit card,Yes,No,No,No,No,0,0,1,1298,38911,39.0,4,Yes,No
+CUST20221,34,Female,South,31,One year,DSL,Bank transfer,No,Yes,No,No,Yes,2,2,1,1116,35026,63.5,1,Yes,Yes
+CUST20222,62,Male,West,36,Month-to-month,Fiber optic,Electronic check,Yes,No,No,Yes,Yes,1,1,0,1403,51165,34.3,4,Yes,Yes
+CUST20223,30,Female,North,57,Two year,No internet,Electronic check,Yes,Yes,No,Yes,No,2,1,1,802,46408,40.0,1,No,No
+CUST20224,64,Male,South,26,Month-to-month,No internet,UPI,No,No,Yes,Yes,Yes,1,1,0,863,22247,18.1,1,No,No
+CUST20225,30,Male,East,25,Two year,Fiber optic,Credit card,No,Yes,No,No,No,0,1,0,1113,27101,67.5,2,No,Yes
+CUST20226,37,Male,West,36,One year,DSL,UPI,Yes,Yes,No,Yes,Yes,2,0,1,1217,42609,86.9,2,No,Yes
+CUST20227,37,Female,North,17,Month-to-month,DSL,Bank transfer,Yes,No,Yes,No,Yes,0,1,1,1215,19918,44.9,2,No,No
+CUST20228,68,Male,West,5,Month-to-month,Fiber optic,Electronic check,Yes,Yes,No,No,Yes,1,0,2,1381,6913,32.1,3,Yes,Yes
+CUST20229,65,Male,South,57,Month-to-month,Fiber optic,Credit card,No,No,Yes,Yes,No,0,0,0,1464,75803,29.0,3,No,No
+CUST20230,57,Male,South,31,One year,DSL,Bank transfer,No,No,No,No,Yes,0,0,2,1019,28629,66.8,5,Yes,No
+CUST20231,21,Male,South,29,Month-to-month,Fiber optic,Credit card,No,No,Yes,No,Yes,3,0,1,1396,39528,63.0,3,No,Yes
+CUST20232,25,Female,West,10,Month-to-month,DSL,UPI,Yes,No,No,No,No,0,1,1,1152,10709,58.7,5,Yes,Yes
+CUST20233,37,Female,West,31,Month-to-month,Fiber optic,UPI,No,Yes,No,Yes,No,1,0,1,1415,42940,54.7,5,Yes,Yes
+CUST20234,34,Male,East,72,Two year,No internet,Credit card,No,No,No,No,No,1,0,1,809,58599,44.0,2,No,No
+CUST20235,30,Female,East,38,One year,DSL,Bank transfer,No,No,Yes,No,Yes,3,0,1,912,34445,39.7,2,Yes,No
+CUST20236,24,Other,West,65,One year,DSL,UPI,No,Yes,No,Yes,No,2,1,1,1119,72768,75.8,3,No,Yes
+CUST20237,67,Male,South,22,Two year,Fiber optic,Credit card,No,No,No,Yes,Yes,1,0,0,1216,24373,49.3,1,No,No
+CUST20238,32,Female,East,50,Month-to-month,Fiber optic,Electronic check,No,Yes,No,Yes,Yes,5,0,0,1425,65323,68.3,4,No,Yes
+CUST20239,40,Male,East,72,Month-to-month,DSL,Bank transfer,No,Yes,Yes,No,Yes,0,1,1,1068,69819,41.7,3,No,Yes
+CUST20240,68,Male,South,35,Two year,Fiber optic,UPI,Yes,No,No,Yes,No,0,0,3,1061,37526,17.7,3,No,No
+CUST20241,22,Female,East,27,Two year,Fiber optic,UPI,No,Yes,No,No,Yes,3,0,2,1031,26631,61.5,5,No,No
+CUST20242,29,Female,East,20,Month-to-month,DSL,Electronic check,Yes,No,No,No,No,0,0,1,1186,22915,31.8,2,No,Yes
+CUST20243,46,Male,East,27,Month-to-month,DSL,UPI,Yes,Yes,No,No,No,2,0,2,1111,30738,37.1,3,No,No
+CUST20244,46,Male,North,25,Month-to-month,DSL,UPI,Yes,No,Yes,No,No,0,0,1,1095,25481,62.2,2,Yes,No
+CUST20245,61,Female,West,33,One year,No internet,Bank transfer,Yes,Yes,No,No,Yes,1,0,0,823,25897,36.9,4,No,No
+CUST20246,21,Male,West,39,Month-to-month,Fiber optic,UPI,Yes,No,No,No,Yes,4,1,0,1237,47052,55.9,5,Yes,No
+CUST20247,68,Male,West,13,Month-to-month,No internet,Bank transfer,No,No,Yes,Yes,Yes,5,2,0,936,11853,72.9,2,Yes,Yes
+CUST20248,31,Male,South,49,Month-to-month,DSL,UPI,Yes,No,Yes,No,Yes,1,1,3,1262,63688,49.3,2,No,No
+CUST20249,64,Male,West,22,One year,Fiber optic,UPI,Yes,Yes,Yes,No,No,0,0,1,1094,23849,57.9,5,No,No
+CUST20250,65,Male,South,7,Month-to-month,DSL,Bank transfer,Yes,No,Yes,Yes,No,1,0,3,1290,9008,41.8,3,Yes,No
+CUST20251,32,Female,East,41,Month-to-month,Fiber optic,Bank transfer,Yes,No,Yes,Yes,Yes,5,0,0,1527,61491,72.4,1,Yes,Yes
+CUST20252,52,Male,West,40,One year,DSL,Credit card,No,No,No,Yes,Yes,1,0,1,1066,42629,56.5,1,Yes,Yes
+CUST20253,31,Male,South,30,One year,Fiber optic,Credit card,No,No,No,Yes,Yes,0,0,1,1330,40169,73.0,1,No,No
+CUST20254,39,Female,South,45,Month-to-month,Fiber optic,Electronic check,Yes,No,Yes,No,Yes,0,1,0,1311,57698,43.5,1,No,No
+CUST20255,52,Female,North,12,Two year,DSL,Electronic check,No,Yes,No,No,No,2,1,1,957,10437,73.1,5,Yes,Yes
+CUST20256,37,Male,South,35,Month-to-month,DSL,Credit card,No,Yes,No,Yes,Yes,1,0,0,1247,40188,62.9,3,Yes,No
+CUST20257,46,Male,South,36,Month-to-month,Fiber optic,Bank transfer,No,Yes,Yes,Yes,No,2,0,0,1345,45279,44.2,4,Yes,No
+CUST20258,57,Other,North,1,Two year,Fiber optic,Electronic check,No,No,Yes,No,Yes,1,0,1,1087,1027,41.0,1,Yes,No
+CUST20259,32,Other,East,45,One year,Fiber optic,Bank transfer,Yes,No,Yes,Yes,Yes,2,0,1,1336,58657,22.7,4,Yes,No
+CUST20260,30,Female,East,15,Two year,No internet,UPI,No,Yes,Yes,Yes,Yes,1,1,1,768,10593,17.3,5,No,No
+CUST20261,66,Male,South,7,Month-to-month,DSL,UPI,No,No,No,No,Yes,2,2,1,1122,7386,43.1,2,No,Yes
+CUST20262,50,Female,South,10,Two year,No internet,Credit card,No,No,Yes,No,Yes,0,0,0,766,6896,31.0,1,No,No
+CUST20263,37,Female,South,36,Month-to-month,DSL,Electronic check,No,No,Yes,Yes,No,0,0,2,1370,48381,48.0,4,Yes,No
+CUST20264,32,Male,North,8,Month-to-month,Fiber optic,UPI,No,Yes,Yes,Yes,No,0,3,3,1316,10000,53.1,2,No,Yes
+CUST20265,50,Male,South,71,Two year,No internet,Bank transfer,Yes,No,No,Yes,No,0,1,0,884,56663,61.1,1,No,No
+CUST20266,65,Male,North,53,Month-to-month,DSL,Bank transfer,No,Yes,No,No,No,1,0,2,907,44234,56.5,5,No,Yes
+CUST20267,37,Male,South,46,Month-to-month,DSL,UPI,No,No,No,Yes,Yes,1,0,0,1205,56088,13.2,4,No,Yes
+CUST20268,53,Male,East,9,Month-to-month,Fiber optic,Bank transfer,Yes,Yes,Yes,No,Yes,3,1,1,1259,11605,50.4,5,Yes,No
+CUST20269,54,Male,South,24,Two year,DSL,UPI,Yes,No,No,Yes,No,1,0,0,893,21334,40.8,2,No,No
+CUST20270,19,Male,South,33,Month-to-month,Fiber optic,UPI,Yes,No,No,Yes,Yes,1,0,1,1430,47273,24.5,5,Yes,Yes
+CUST20271,21,Male,West,38,Month-to-month,Fiber optic,UPI,Yes,No,Yes,Yes,Yes,1,1,0,1538,57486,18.7,2,Yes,No
+CUST20272,28,Male,South,69,One year,DSL,Bank transfer,No,Yes,No,No,No,3,0,1,1045,72287,67.2,4,Yes,No
+CUST20273,18,Male,East,42,Month-to-month,Fiber optic,Electronic check,Yes,No,No,Yes,No,1,0,1,1239,53306,35.2,1,Yes,Yes
+CUST20274,53,Male,North,65,Two year,Fiber optic,Electronic check,Yes,Yes,Yes,Yes,No,2,2,0,1243,73214,61.4,3,No,No
+CUST20275,23,Male,North,27,One year,DSL,UPI,No,No,No,Yes,Yes,2,0,3,1161,29287,34.0,5,No,No
+CUST20276,67,Female,South,51,Month-to-month,No internet,Credit card,No,No,Yes,Yes,No,1,0,0,950,47305,44.8,2,No,Yes
+CUST20277,41,Female,East,12,One year,Fiber optic,Credit card,Yes,Yes,Yes,No,Yes,1,0,2,1449,17900,33.2,5,No,No
+CUST20278,19,Male,West,17,Month-to-month,DSL,Credit card,Yes,Yes,No,Yes,No,2,0,3,1117,18710,16.8,3,Yes,No
+CUST20279,44,Female,East,51,Two year,Fiber optic,Credit card,No,No,Yes,No,Yes,2,0,1,1050,49344,52.7,5,No,No
+CUST20280,24,Female,West,63,Month-to-month,Fiber optic,Bank transfer,No,No,No,Yes,Yes,1,0,0,1433,90059,58.3,1,Yes,Yes
+CUST20281,33,Male,East,37,Month-to-month,Fiber optic,Credit card,Yes,No,No,Yes,Yes,1,0,0,1576,55181,17.7,5,Yes,Yes
+CUST20282,38,Other,South,49,Month-to-month,Fiber optic,UPI,No,Yes,No,Yes,No,4,0,0,1507,66685,25.8,5,Yes,No
+CUST20283,44,Male,South,8,Two year,No internet,UPI,No,Yes,Yes,No,Yes,0,0,2,673,4846,31.2,5,Yes,No
+CUST20284,43,Male,South,12,One year,Fiber optic,Credit card,No,No,No,No,No,0,1,1,1293,15704,58.8,4,No,No
+CUST20285,37,Female,South,68,Month-to-month,DSL,Bank transfer,No,No,No,Yes,Yes,1,0,0,1214,80197,54.3,1,No,Yes
+CUST20286,41,Female,South,50,Month-to-month,DSL,UPI,Yes,No,Yes,No,Yes,2,0,3,1127,51620,47.1,1,No,Yes
+CUST20287,66,Male,South,39,Month-to-month,No internet,Credit card,No,No,No,Yes,No,1,1,0,900,34878,45.7,3,No,Yes
+CUST20288,26,Male,North,56,Month-to-month,Fiber optic,Electronic check,No,Yes,No,Yes,Yes,1,1,0,1428,76674,71.8,1,No,No
+CUST20289,26,Female,South,33,Month-to-month,No internet,Electronic check,Yes,No,Yes,No,No,1,0,0,743,22438,61.4,4,No,No
+CUST20290,35,Male,East,25,Month-to-month,DSL,UPI,Yes,Yes,No,Yes,Yes,1,0,2,1166,27355,53.5,4,No,No
+CUST20291,63,Female,North,25,One year,DSL,Electronic check,Yes,No,Yes,Yes,Yes,0,2,1,1030,23677,8.3,5,Yes,No
+CUST20292,21,Female,East,20,Month-to-month,DSL,UPI,No,No,No,No,Yes,1,1,1,1089,21132,43.1,1,Yes,No
+CUST20293,24,Male,East,22,Two year,DSL,UPI,No,Yes,No,No,No,1,1,3,922,19883,37.6,3,No,No
+CUST20294,67,Male,East,18,Two year,DSL,Electronic check,Yes,No,Yes,Yes,Yes,1,1,3,1036,18603,48.1,5,Yes,Yes
+CUST20295,69,Male,South,42,Two year,DSL,Electronic check,Yes,No,Yes,Yes,No,1,1,1,1270,54496,50.2,4,Yes,No
+CUST20296,56,Male,North,4,Two year,No internet,Bank transfer,No,No,Yes,Yes,No,0,0,0,785,2886,66.4,1,Yes,No
+CUST20297,24,Male,South,22,Month-to-month,Fiber optic,Electronic check,No,Yes,Yes,Yes,Yes,1,0,0,1251,25460,33.2,3,No,Yes
+CUST20298,37,Female,West,25,Month-to-month,DSL,UPI,No,No,Yes,No,Yes,0,0,1,1279,29684,23.9,5,No,No
+CUST20299,18,Male,North,34,Month-to-month,Fiber optic,Electronic check,No,No,Yes,No,Yes,0,0,0,1153,39551,51.0,5,No,Yes
+CUST20300,44,Male,East,39,One year,DSL,Bank transfer,Yes,No,No,Yes,Yes,1,0,0,1153,41387,62.5,5,Yes,No
+CUST20301,50,Female,West,23,One year,Fiber optic,UPI,Yes,Yes,No,Yes,Yes,2,1,1,1433,31043,31.2,4,Yes,No
+CUST20302,45,Male,South,60,Month-to-month,Fiber optic,UPI,Yes,No,No,Yes,Yes,1,1,2,1487,80822,43.2,1,No,No
+CUST20303,34,Female,East,35,One year,Fiber optic,Credit card,Yes,Yes,Yes,Yes,Yes,0,1,1,1408,49203,58.9,2,No,No
+CUST20304,27,Female,North,60,Two year,Fiber optic,Bank transfer,Yes,Yes,Yes,Yes,Yes,4,1,3,1196,73376,34.0,3,Yes,No
+CUST20305,24,Female,South,51,Two year,DSL,Electronic check,Yes,Yes,Yes,Yes,No,1,2,1,1110,55798,9.3,5,Yes,No
+CUST20306,44,Male,East,5,Month-to-month,DSL,UPI,No,Yes,No,Yes,Yes,1,0,1,1183,6003,57.4,1,Yes,Yes
+CUST20307,53,Male,West,26,Month-to-month,DSL,UPI,Yes,Yes,No,No,Yes,0,0,0,1088,28420,18.3,1,No,No
+CUST20308,35,Female,East,37,Two year,Fiber optic,UPI,No,Yes,Yes,Yes,Yes,1,0,0,1212,40715,56.2,5,No,No
+CUST20309,62,Female,North,42,Month-to-month,Fiber optic,UPI,Yes,Yes,No,Yes,Yes,1,0,2,1492,59313,15.7,3,Yes,Yes
+CUST20310,28,Male,South,44,Two year,Fiber optic,Electronic check,Yes,Yes,No,No,No,3,0,1,971,42672,35.4,1,No,Yes
+CUST20311,45,Male,South,10,Two year,Fiber optic,Electronic check,No,Yes,Yes,Yes,Yes,4,0,1,1162,11196,64.1,5,No,No
+CUST20312,40,Male,North,35,Month-to-month,DSL,Bank transfer,Yes,Yes,No,Yes,No,0,0,1,1258,44414,42.0,1,Yes,Yes
+CUST20313,46,Female,North,34,Month-to-month,Fiber optic,Electronic check,No,Yes,No,No,No,1,0,0,1157,39775,54.2,3,Yes,Yes
+CUST20314,48,Male,East,58,One year,Fiber optic,UPI,Yes,No,No,Yes,No,0,0,2,1287,75122,54.2,3,No,Yes
+CUST20315,36,Male,North,62,Two year,DSL,Bank transfer,No,No,No,Yes,Yes,1,1,0,1072,61081,15.2,1,Yes,No
+CUST20316,47,Female,East,46,Two year,Fiber optic,Credit card,Yes,No,No,Yes,Yes,1,1,3,1140,49361,16.7,5,Yes,No
+CUST20317,36,Male,West,44,One year,No internet,Bank transfer,No,No,Yes,Yes,Yes,3,0,1,677,27298,45.0,4,No,No
+CUST20318,19,Female,South,62,Two year,DSL,UPI,No,No,No,Yes,Yes,1,0,0,1073,66511,69.2,1,No,No
+CUST20319,61,Male,West,53,Month-to-month,No internet,Electronic check,Yes,No,Yes,Yes,Yes,2,2,2,939,50899,38.3,3,Yes,No
+CUST20320,58,Male,South,10,One year,Fiber optic,Electronic check,No,Yes,Yes,Yes,No,0,0,2,1213,11344,68.1,4,No,Yes
+CUST20321,42,Male,West,26,One year,Fiber optic,Electronic check,No,No,No,No,No,0,0,1,967,25141,47.0,3,Yes,No
+CUST20322,22,Female,West,3,One year,DSL,Electronic check,No,Yes,No,Yes,No,1,0,1,1132,3357,39.4,3,No,No
+CUST20323,66,Male,South,66,One year,DSL,Credit card,Yes,No,No,No,Yes,1,0,0,1173,75332,27.4,5,No,No
+CUST20324,25,Female,East,56,Two year,Fiber optic,Electronic check,No,Yes,No,Yes,Yes,1,0,2,1109,62258,37.1,3,Yes,Yes
+CUST20325,64,Male,West,53,Month-to-month,Fiber optic,Credit card,No,No,Yes,Yes,Yes,1,0,0,1388,74600,42.2,2,No,No
+CUST20326,29,Female,East,9,One year,DSL,Credit card,No,No,No,Yes,Yes,3,0,2,1135,10261,68.6,5,No,No
+CUST20327,22,Female,North,21,Two year,Fiber optic,Credit card,Yes,Yes,No,Yes,Yes,2,0,1,1315,24854,66.3,2,Yes,Yes
+CUST20328,27,Male,South,6,Month-to-month,Fiber optic,Bank transfer,Yes,No,Yes,No,Yes,2,0,0,1570,8810,25.9,3,Yes,Yes
+CUST20329,40,Other,East,9,Month-to-month,DSL,UPI,Yes,Yes,No,No,Yes,3,1,0,1111,9756,21.0,5,Yes,Yes
+CUST20330,42,Male,West,72,One year,Fiber optic,Bank transfer,No,Yes,No,Yes,No,3,0,0,1329,87822,13.2,4,No,No
+CUST20331,38,Male,South,53,One year,DSL,UPI,No,No,Yes,Yes,Yes,2,1,0,1164,59524,20.9,3,Yes,Yes
+CUST20332,56,Female,East,44,Month-to-month,DSL,Electronic check,No,Yes,Yes,No,Yes,3,0,1,1197,51481,29.6,2,No,Yes
+CUST20333,41,Male,West,22,Month-to-month,Fiber optic,UPI,Yes,No,Yes,Yes,Yes,2,0,1,1502,30419,61.9,2,No,No
+CUST20334,35,Male,East,70,One year,No internet,UPI,No,Yes,No,Yes,Yes,2,1,0,860,60160,34.0,4,No,No
+CUST20335,25,Female,West,59,Month-to-month,Fiber optic,Electronic check,No,Yes,Yes,Yes,Yes,1,0,1,1378,77658,36.2,3,Yes,No
+CUST20336,60,Female,East,5,Month-to-month,DSL,Bank transfer,Yes,No,No,No,No,1,0,1,1186,5658,5.8,4,No,No
+CUST20337,25,Male,North,67,Month-to-month,Fiber optic,UPI,No,No,Yes,No,No,1,0,0,1122,74464,49.0,1,No,Yes
+CUST20338,42,Female,West,1,Month-to-month,Fiber optic,UPI,No,Yes,No,Yes,Yes,0,0,3,1440,1312,32.7,4,No,Yes
+CUST20339,64,Male,East,5,One year,No internet,Credit card,Yes,Yes,No,Yes,No,0,0,1,956,4372,43.6,5,No,No
+CUST20340,42,Female,North,33,Two year,Fiber optic,UPI,No,Yes,No,No,Yes,0,0,2,1249,39788,70.5,2,Yes,No
+CUST20341,50,Female,West,60,Month-to-month,Fiber optic,Bank transfer,Yes,No,No,No,Yes,0,0,0,1332,75248,74.5,1,No,No
+CUST20342,38,Female,North,35,One year,DSL,UPI,No,Yes,No,No,Yes,1,0,1,782,27868,41.3,4,No,No
+CUST20343,24,Female,East,37,Two year,Fiber optic,UPI,Yes,Yes,No,Yes,Yes,0,2,1,1419,50354,31.0,2,Yes,Yes
+CUST20344,45,Female,West,45,Month-to-month,DSL,UPI,No,Yes,No,No,Yes,0,0,2,1178,51784,33.0,4,No,Yes
+CUST20345,60,Female,East,28,Month-to-month,No internet,UPI,No,No,No,No,Yes,1,0,1,902,23786,61.5,2,Yes,No
+CUST20346,38,Male,West,25,Month-to-month,DSL,Credit card,Yes,Yes,No,No,Yes,1,0,0,1087,25633,33.4,2,Yes,No
+CUST20347,53,Female,North,17,Month-to-month,Fiber optic,UPI,Yes,Yes,Yes,Yes,Yes,2,1,3,1404,24447,54.2,3,Yes,No
+CUST20348,42,Female,South,51,Month-to-month,Fiber optic,Credit card,Yes,No,No,No,Yes,3,0,3,1502,71896,77.0,1,No,Yes
+CUST20349,55,Male,West,62,One year,No internet,UPI,Yes,No,Yes,Yes,No,1,0,1,854,48203,41.1,2,Yes,No
+CUST20350,36,Male,South,46,Two year,Fiber optic,UPI,No,Yes,Yes,Yes,No,1,2,2,1168,49066,51.3,2,No,No
+CUST20351,56,Female,West,9,Month-to-month,No internet,Bank transfer,No,No,No,Yes,Yes,4,1,4,1228,10186,6.9,4,No,Yes
+CUST20352,48,Female,North,13,Month-to-month,Fiber optic,Electronic check,No,No,No,No,No,2,1,1,1513,18003,36.9,2,Yes,Yes
+CUST20353,36,Female,South,63,Month-to-month,No internet,Bank transfer,No,Yes,Yes,No,No,3,1,0,745,46334,30.6,1,No,No
+CUST20354,20,Female,South,62,Two year,Fiber optic,Bank transfer,Yes,No,Yes,No,Yes,0,1,1,1062,66582,5.2,1,Yes,No
+CUST20355,28,Male,West,2,Month-to-month,Fiber optic,Credit card,No,No,No,Yes,Yes,2,1,2,1499,2820,58.5,2,No,Yes
+CUST20356,47,Female,North,23,Month-to-month,DSL,Credit card,Yes,No,No,Yes,No,0,0,2,1274,26412,73.0,4,No,Yes
+CUST20357,43,Male,South,25,Month-to-month,Fiber optic,Bank transfer,Yes,Yes,No,No,Yes,2,0,1,1290,31322,23.4,5,Yes,No
+CUST20358,61,Female,East,58,One year,Fiber optic,Credit card,No,Yes,No,No,Yes,1,0,1,1309,77461,40.7,5,Yes,No
+CUST20359,25,Female,North,60,Month-to-month,Fiber optic,Bank transfer,Yes,Yes,No,No,Yes,1,0,2,1375,75320,40.0,5,Yes,No
+CUST20360,65,Female,South,20,Month-to-month,DSL,Electronic check,Yes,Yes,No,Yes,Yes,0,2,1,1130,20823,30.0,5,Yes,Yes
+CUST20361,24,Female,South,39,Two year,Fiber optic,Electronic check,No,Yes,No,No,No,1,0,2,1169,45213,61.1,5,Yes,No
+CUST20362,24,Female,West,29,Month-to-month,No internet,Electronic check,Yes,Yes,Yes,Yes,Yes,0,0,0,1205,35987,48.2,4,Yes,Yes
+CUST20363,66,Male,North,58,Two year,DSL,Credit card,Yes,Yes,Yes,Yes,No,2,0,2,1138,61499,23.5,4,Yes,No
+CUST20364,68,Male,North,72,One year,Fiber optic,Credit card,No,No,Yes,Yes,Yes,1,1,0,1415,95385,58.1,1,Yes,No
+CUST20365,21,Female,West,17,Two year,Fiber optic,UPI,Yes,No,Yes,No,Yes,0,0,1,1097,19134,25.0,3,Yes,No
+CUST20366,22,Male,East,69,Month-to-month,Fiber optic,Bank transfer,No,No,Yes,No,No,1,0,1,1490,95644,36.8,5,No,Yes
+CUST20367,21,Male,South,60,One year,Fiber optic,Bank transfer,No,Yes,Yes,No,Yes,0,0,2,1267,77491,43.6,2,No,No
+CUST20368,66,Female,West,67,Month-to-month,Fiber optic,Electronic check,No,No,No,Yes,Yes,3,0,1,1347,81661,51.7,4,Yes,Yes
+CUST20369,57,Male,East,36,Month-to-month,Fiber optic,Credit card,Yes,No,No,No,Yes,1,0,1,1191,41673,71.5,4,No,No
+CUST20370,55,Male,East,19,Month-to-month,Fiber optic,Electronic check,No,No,No,Yes,Yes,1,0,1,1316,25349,2.0,2,No,Yes
+CUST20371,29,Female,North,9,Month-to-month,Fiber optic,Bank transfer,Yes,Yes,No,No,No,3,0,1,1470,13557,40.5,3,No,No
+CUST20372,34,Female,West,39,Month-to-month,Fiber optic,Credit card,No,No,No,No,No,0,1,2,1431,53293,53.4,3,No,No
+CUST20373,21,Male,East,47,One year,Fiber optic,UPI,No,Yes,Yes,No,Yes,2,0,0,1289,60229,50.1,3,No,No
+CUST20374,25,Female,East,12,Month-to-month,DSL,Credit card,No,Yes,Yes,Yes,Yes,1,0,2,1245,14776,65.2,2,No,Yes
+CUST20375,53,Male,North,36,Month-to-month,Fiber optic,Bank transfer,No,Yes,No,Yes,No,3,1,1,1310,45932,55.7,3,No,No
+CUST20376,37,Female,North,15,Month-to-month,DSL,Bank transfer,No,No,Yes,No,No,0,2,0,1049,15280,64.7,2,No,Yes
+CUST20377,53,Male,East,51,One year,No internet,Electronic check,Yes,Yes,Yes,Yes,Yes,1,0,2,752,37447,39.6,3,No,No
+CUST20378,21,Other,North,39,Two year,DSL,Credit card,Yes,Yes,No,Yes,Yes,2,1,2,967,35079,50.8,4,No,No
+CUST20379,26,Male,West,71,One year,No internet,UPI,No,No,No,No,No,0,0,3,779,53740,34.8,1,No,No
+CUST20380,63,Female,South,16,Month-to-month,No internet,Credit card,No,Yes,No,Yes,Yes,2,0,0,1100,17058,62.1,1,Yes,Yes
+CUST20381,63,Female,East,39,Two year,Fiber optic,Electronic check,No,Yes,No,Yes,Yes,2,1,1,1277,49227,57.4,4,No,No
+CUST20382,19,Male,East,30,Two year,Fiber optic,Electronic check,No,No,No,Yes,Yes,2,0,2,1328,40079,2.0,4,Yes,No
+CUST20383,29,Female,West,32,Month-to-month,Fiber optic,Credit card,Yes,Yes,Yes,Yes,Yes,1,1,0,1344,38862,47.8,3,No,Yes
+CUST20384,45,Female,South,23,Two year,No internet,Credit card,No,No,No,Yes,Yes,3,0,1,971,22666,25.7,3,No,No
+CUST20385,58,Female,West,20,Month-to-month,No internet,Bank transfer,Yes,Yes,Yes,Yes,Yes,0,0,0,1024,20335,2.0,1,No,No
+CUST20386,50,Female,East,49,Two year,Fiber optic,UPI,No,Yes,Yes,No,Yes,1,1,0,1409,68653,53.5,3,No,No
+CUST20387,27,Male,West,9,One year,DSL,Bank transfer,No,Yes,Yes,No,No,1,1,2,1066,9262,39.5,4,No,No
+CUST20388,18,Male,South,57,Month-to-month,No internet,Bank transfer,No,No,Yes,No,Yes,1,0,1,903,47340,2.0,3,Yes,Yes
+CUST20389,35,Male,West,41,Two year,No internet,Credit card,Yes,Yes,No,Yes,No,1,0,1,662,26387,46.2,1,Yes,No
+CUST20390,27,Female,East,56,Month-to-month,Fiber optic,Bank transfer,No,Yes,Yes,Yes,Yes,1,0,0,1564,86423,31.5,2,No,No
+CUST20391,59,Female,East,67,Month-to-month,DSL,Electronic check,No,Yes,Yes,No,Yes,2,2,3,1122,70968,51.0,5,No,Yes
+CUST20392,32,Female,North,3,One year,DSL,Bank transfer,Yes,Yes,Yes,Yes,Yes,2,3,4,1099,3241,25.9,2,Yes,No
+CUST20393,42,Male,South,56,Month-to-month,No internet,Electronic check,Yes,Yes,No,No,No,1,0,0,873,45489,16.7,3,No,No
+CUST20394,61,Male,North,70,Month-to-month,No internet,Credit card,Yes,Yes,Yes,No,Yes,0,1,0,1033,69941,44.0,3,Yes,No
+CUST20395,49,Female,North,11,Month-to-month,Fiber optic,Electronic check,Yes,Yes,No,Yes,Yes,1,1,2,1196,13244,60.8,3,No,No
+CUST20396,28,Female,East,67,Two year,Fiber optic,UPI,Yes,Yes,No,Yes,Yes,1,1,0,1353,85375,57.9,4,Yes,No
+CUST20397,25,Female,East,44,Month-to-month,Fiber optic,UPI,No,Yes,Yes,Yes,No,0,0,1,1380,58700,54.3,3,Yes,No
+CUST20398,39,Female,South,21,Month-to-month,Fiber optic,Electronic check,No,Yes,Yes,No,Yes,1,0,1,1359,28004,58.0,4,Yes,Yes
+CUST20399,22,Male,South,69,Month-to-month,DSL,Electronic check,No,No,No,No,Yes,1,1,2,1319,82731,38.1,2,Yes,No
+CUST20400,70,Female,North,7,One year,DSL,Electronic check,No,Yes,Yes,No,No,1,0,1,1174,7963,9.5,5,No,No
+CUST20401,56,Male,North,42,One year,Fiber optic,Bank transfer,Yes,Yes,Yes,Yes,Yes,1,0,2,1497,58595,64.4,3,No,Yes
+CUST20402,55,Female,West,9,Month-to-month,Fiber optic,Bank transfer,No,No,No,No,Yes,1,0,1,1472,12683,6.6,5,No,Yes
+CUST20403,34,Male,East,37,Two year,Fiber optic,Electronic check,Yes,No,Yes,Yes,Yes,1,0,0,1206,45544,42.2,3,No,No
+CUST20404,30,Female,West,7,Two year,No internet,Bank transfer,Yes,No,No,Yes,Yes,2,1,0,862,6069,40.8,3,No,No
+CUST20405,45,Female,South,68,Month-to-month,DSL,Credit card,No,No,No,No,No,0,0,0,1097,76539,54.2,2,No,No
+CUST20406,38,Female,South,64,Month-to-month,Fiber optic,Electronic check,Yes,Yes,Yes,No,Yes,0,0,0,1222,77794,6.9,4,No,No
+CUST20407,21,Male,South,30,Month-to-month,Fiber optic,Bank transfer,Yes,Yes,Yes,Yes,Yes,1,1,0,1422,42242,61.4,5,No,No
+CUST20408,65,Male,North,48,One year,Fiber optic,Electronic check,No,Yes,Yes,Yes,Yes,0,0,1,1271,60387,54.3,2,No,No
+CUST20409,54,Male,West,17,Month-to-month,No internet,UPI,Yes,No,No,No,No,5,0,0,1000,16208,40.2,4,No,No
+CUST20410,23,Female,East,54,Two year,DSL,Electronic check,No,Yes,No,Yes,Yes,1,1,1,1032,50439,26.5,3,Yes,No
+CUST20411,21,Male,South,47,One year,Fiber optic,Credit card,No,Yes,No,No,Yes,2,0,1,1155,54938,47.6,1,Yes,Yes
+CUST20412,35,Female,East,16,Month-to-month,No internet,UPI,Yes,No,No,No,Yes,1,1,3,798,12167,48.9,2,No,Yes
+CUST20413,31,Male,East,17,Month-to-month,No internet,Bank transfer,Yes,No,No,Yes,No,2,0,0,980,15856,24.0,4,No,No
+CUST20414,27,Female,South,39,Month-to-month,DSL,Bank transfer,Yes,No,No,No,Yes,2,1,1,1137,43009,28.2,4,Yes,No
+CUST20415,42,Female,South,50,Month-to-month,No internet,UPI,No,Yes,No,Yes,Yes,1,0,0,1075,50908,39.0,4,No,Yes
+CUST20416,60,Male,West,54,Month-to-month,DSL,Electronic check,No,No,No,Yes,Yes,0,1,1,1123,58442,42.9,2,Yes,Yes
+CUST20417,55,Female,West,6,One year,No internet,Bank transfer,No,Yes,Yes,Yes,Yes,1,0,2,795,4454,42.5,4,No,No
+CUST20418,65,Male,East,12,Two year,DSL,Electronic check,Yes,No,No,Yes,Yes,2,1,2,1185,13658,45.2,1,No,Yes
+CUST20419,36,Female,North,31,Two year,Fiber optic,UPI,Yes,Yes,No,No,Yes,3,1,0,1180,33918,45.6,4,No,Yes
+CUST20420,33,Female,East,25,Month-to-month,DSL,UPI,Yes,No,No,Yes,Yes,2,1,0,1077,24307,35.2,5,Yes,No
+CUST20421,47,Female,East,39,Two year,Fiber optic,UPI,Yes,No,No,Yes,No,1,1,2,1401,49702,39.3,5,Yes,Yes
+CUST20422,53,Male,South,41,Month-to-month,DSL,Bank transfer,Yes,No,No,Yes,Yes,1,0,0,1170,45280,29.9,1,No,No
+CUST20423,65,Female,South,59,One year,No internet,Bank transfer,No,Yes,No,No,Yes,4,0,0,857,46432,26.3,2,No,No
+CUST20424,22,Female,South,13,Month-to-month,No internet,UPI,No,Yes,No,Yes,Yes,1,2,0,1011,12204,61.0,3,No,Yes
+CUST20425,21,Male,East,34,Month-to-month,Fiber optic,Bank transfer,No,Yes,No,Yes,Yes,1,0,0,1323,43566,32.5,4,No,No
+CUST20426,43,Male,South,36,One year,Fiber optic,Electronic check,No,No,Yes,Yes,Yes,3,0,1,1260,43819,63.0,2,No,Yes
+CUST20427,44,Female,East,67,One year,DSL,UPI,No,No,No,Yes,No,2,0,2,1032,68132,37.3,2,No,Yes
+CUST20428,34,Female,East,18,One year,Fiber optic,Bank transfer,No,No,No,Yes,No,0,0,0,1237,20115,30.4,3,No,No
+CUST20429,21,Female,East,28,Month-to-month,DSL,Electronic check,Yes,No,No,No,No,4,1,0,1123,29843,35.6,2,No,No
+CUST20430,55,Female,North,60,One year,No internet,UPI,No,Yes,No,No,No,4,1,0,1018,58830,44.7,4,Yes,No
+CUST20431,38,Female,North,48,Two year,DSL,Credit card,No,No,Yes,Yes,Yes,1,2,1,1009,46386,53.9,2,No,No
+CUST20432,21,Male,North,66,Month-to-month,No internet,Credit card,No,No,Yes,Yes,Yes,0,0,1,777,51268,39.0,5,Yes,No
+CUST20433,62,Male,South,59,One year,Fiber optic,Electronic check,Yes,Yes,No,Yes,No,1,0,0,1360,76004,72.7,4,No,No
+CUST20434,41,Female,West,13,Two year,Fiber optic,Bank transfer,Yes,No,No,No,No,5,0,0,994,11760,19.3,1,No,Yes
+CUST20435,19,Male,East,12,One year,DSL,Bank transfer,Yes,No,Yes,Yes,No,1,0,1,1111,12376,49.8,3,No,No
+CUST20436,62,Male,North,4,Month-to-month,Fiber optic,Bank transfer,No,Yes,Yes,No,Yes,4,1,0,1301,5272,54.2,1,No,Yes
+CUST20437,47,Female,West,32,One year,Fiber optic,UPI,Yes,Yes,No,Yes,No,0,2,2,1189,35067,78.0,2,Yes,Yes
+CUST20438,69,Male,South,44,One year,DSL,UPI,Yes,Yes,No,No,No,2,0,1,1172,47257,39.4,1,Yes,No
+CUST20439,19,Female,East,20,Month-to-month,DSL,Credit card,No,Yes,Yes,Yes,Yes,1,0,1,1246,24908,7.6,5,Yes,Yes
+CUST20440,35,Female,South,21,Month-to-month,DSL,Electronic check,No,No,No,No,No,0,2,1,983,19576,24.5,3,No,Yes
+CUST20441,60,Female,North,36,One year,No internet,UPI,Yes,No,No,Yes,No,0,1,0,1012,35538,8.4,2,No,No
+CUST20442,28,Male,South,57,Month-to-month,Fiber optic,Electronic check,Yes,Yes,Yes,Yes,Yes,0,1,0,1491,85427,27.2,4,Yes,No
+CUST20443,64,Female,East,38,Month-to-month,Fiber optic,UPI,No,No,No,No,Yes,1,0,3,1255,45157,58.5,2,Yes,Yes
+CUST20444,59,Male,West,21,Month-to-month,DSL,Credit card,No,No,Yes,Yes,Yes,0,0,1,1337,28607,43.6,2,No,No
+CUST20445,28,Male,North,14,Month-to-month,Fiber optic,UPI,Yes,Yes,Yes,Yes,Yes,4,0,0,1543,22063,40.9,1,Yes,No
+CUST20446,70,Male,West,22,Month-to-month,Fiber optic,Bank transfer,No,No,Yes,No,Yes,0,0,0,1230,26275,34.0,1,Yes,Yes
+CUST20447,32,Male,North,46,Month-to-month,Fiber optic,Bank transfer,Yes,Yes,No,No,No,0,1,3,1353,57722,19.9,1,No,No
+CUST20448,42,Female,South,68,Month-to-month,Fiber optic,UPI,Yes,Yes,Yes,No,Yes,3,1,0,1500,97705,63.0,5,Yes,No
+CUST20449,27,Male,South,48,Month-to-month,DSL,Credit card,Yes,No,No,Yes,Yes,1,0,1,1185,51578,13.6,2,No,No
+CUST20450,70,Male,South,54,Month-to-month,No internet,Electronic check,Yes,Yes,No,Yes,No,1,0,2,909,48356,20.7,2,No,Yes
+CUST20451,49,Male,East,41,Month-to-month,DSL,Credit card,Yes,No,No,Yes,Yes,1,1,0,1129,46550,48.3,2,No,Yes
+CUST20452,54,Male,East,36,Month-to-month,Fiber optic,Bank transfer,No,No,No,Yes,Yes,1,0,0,1265,43289,43.6,2,Yes,Yes
+CUST20453,58,Male,North,65,Two year,No internet,Credit card,No,Yes,No,Yes,No,0,0,0,694,43105,52.8,5,No,No
+CUST20454,47,Female,North,22,One year,Fiber optic,UPI,Yes,Yes,Yes,No,No,1,0,0,971,21432,23.5,1,Yes,No
+CUST20455,42,Female,South,12,One year,Fiber optic,Credit card,No,No,No,Yes,Yes,2,1,1,1439,16886,36.1,5,No,Yes
+CUST20456,25,Male,West,6,Month-to-month,Fiber optic,UPI,No,No,No,No,Yes,1,1,0,1275,7058,45.7,5,No,Yes
+CUST20457,66,Female,North,8,Month-to-month,DSL,Bank transfer,Yes,No,Yes,No,Yes,1,1,1,988,7548,2.4,5,No,Yes
+CUST20458,32,Other,South,42,Month-to-month,Fiber optic,UPI,Yes,No,No,Yes,No,1,0,1,1303,50566,28.1,4,No,Yes
+CUST20459,69,Female,East,47,Month-to-month,Fiber optic,Credit card,No,No,No,Yes,Yes,0,0,0,1408,60414,50.8,1,Yes,Yes
+CUST20460,44,Female,North,44,Month-to-month,DSL,Electronic check,Yes,No,No,No,Yes,1,1,4,1132,49914,15.1,1,No,No
+CUST20461,55,Male,North,21,Two year,DSL,Credit card,Yes,Yes,No,Yes,Yes,3,0,0,1265,25633,71.6,1,No,No
+CUST20462,69,Male,South,46,Two year,Fiber optic,UPI,No,No,No,No,No,0,1,0,1019,48223,37.6,2,No,No
+CUST20463,58,Male,East,18,Month-to-month,DSL,Bank transfer,No,No,No,Yes,Yes,6,0,2,1389,25128,43.5,4,No,Yes
+CUST20464,29,Female,East,55,Month-to-month,Fiber optic,Bank transfer,No,No,No,No,No,0,1,0,1408,73213,38.6,4,Yes,No
+CUST20465,30,Male,East,29,One year,DSL,Bank transfer,No,No,No,Yes,Yes,1,0,1,1305,34963,33.8,3,Yes,No
+CUST20466,32,Male,South,67,Month-to-month,Fiber optic,Credit card,No,Yes,No,Yes,Yes,1,0,1,1306,86001,38.8,3,No,Yes
+CUST20467,29,Male,West,52,Month-to-month,Fiber optic,UPI,No,No,No,Yes,No,1,2,1,1443,69105,21.8,5,No,No
+CUST20468,47,Male,South,27,Month-to-month,Fiber optic,Bank transfer,No,No,Yes,Yes,No,1,1,1,1323,33673,23.0,2,No,Yes
+CUST20469,55,Female,East,38,Month-to-month,Fiber optic,Electronic check,No,No,Yes,Yes,Yes,2,0,1,1330,49647,50.7,2,Yes,No
+CUST20470,41,Male,South,48,Two year,Fiber optic,Electronic check,Yes,No,Yes,No,Yes,1,1,2,1191,55311,39.5,4,No,No
+CUST20471,39,Male,South,34,Month-to-month,DSL,UPI,No,Yes,No,Yes,Yes,1,1,1,1134,39705,37.8,2,Yes,No
+CUST20472,49,Female,South,25,Month-to-month,Fiber optic,UPI,No,Yes,Yes,Yes,Yes,1,0,2,1582,36682,36.3,2,No,No
+CUST20473,31,Male,North,35,One year,DSL,Electronic check,No,Yes,No,Yes,Yes,2,0,0,869,27853,29.0,3,No,Yes
+CUST20474,69,Male,West,15,Month-to-month,DSL,Electronic check,Yes,Yes,No,Yes,No,0,1,2,1407,20633,53.5,3,Yes,Yes
+CUST20475,43,Male,South,18,Month-to-month,DSL,UPI,No,No,No,No,Yes,2,1,2,1035,17007,27.3,3,Yes,Yes
+CUST20476,63,Female,East,53,One year,Fiber optic,UPI,No,Yes,No,No,Yes,2,2,1,1264,64801,39.0,4,No,No
+CUST20477,21,Female,South,16,Two year,DSL,Electronic check,No,No,No,Yes,Yes,1,0,0,967,14578,24.2,2,No,No
+CUST20478,39,Male,West,5,One year,Fiber optic,UPI,Yes,Yes,No,No,No,2,0,2,1159,5321,54.6,4,No,No
+CUST20479,68,Female,East,28,Month-to-month,Fiber optic,Electronic check,No,Yes,Yes,Yes,Yes,2,0,2,1334,36688,47.7,3,No,No
+CUST20480,69,Male,West,71,Month-to-month,DSL,Bank transfer,No,No,Yes,Yes,No,1,1,1,1206,78638,24.6,1,No,Yes
+CUST20481,29,Male,West,50,Two year,DSL,Bank transfer,Yes,Yes,No,No,No,2,4,3,940,43238,90.6,3,No,No
+CUST20482,45,Female,South,52,Month-to-month,Fiber optic,UPI,No,Yes,No,Yes,Yes,2,0,1,1255,58955,38.9,3,No,Yes
+CUST20483,51,Female,East,51,Month-to-month,No internet,Credit card,Yes,No,Yes,Yes,Yes,1,0,0,937,44451,43.5,3,No,Yes
+CUST20484,26,Male,South,67,One year,DSL,UPI,No,No,No,No,Yes,2,0,0,894,60964,49.1,5,Yes,No
+CUST20485,45,Male,West,58,Month-to-month,No internet,Bank transfer,No,No,No,Yes,Yes,1,1,1,880,47002,40.2,3,No,Yes
+CUST20486,45,Male,South,51,One year,Fiber optic,Bank transfer,Yes,Yes,No,No,Yes,1,0,3,1083,56026,58.5,2,No,No
+CUST20487,59,Female,East,59,Month-to-month,DSL,Credit card,Yes,Yes,No,Yes,Yes,0,0,1,1204,65535,60.1,4,No,No
+CUST20488,20,Male,South,51,Two year,DSL,Bank transfer,Yes,Yes,No,No,Yes,0,1,0,992,47085,38.9,1,Yes,No
+CUST20489,45,Female,South,46,Two year,No internet,Bank transfer,No,Yes,No,Yes,No,1,2,1,1035,45179,50.4,1,Yes,No
+CUST20490,28,Male,East,26,One year,Fiber optic,Electronic check,Yes,No,No,Yes,Yes,2,1,2,1158,28118,50.0,5,No,Yes
+CUST20491,40,Female,West,63,Two year,Fiber optic,UPI,Yes,Yes,No,Yes,Yes,2,0,1,1216,74119,38.6,3,No,No
+CUST20492,44,Male,East,15,Month-to-month,DSL,Bank transfer,No,No,No,Yes,Yes,2,0,0,1292,17807,61.4,3,No,Yes
+CUST20493,62,Female,East,2,Month-to-month,DSL,UPI,No,No,No,No,No,2,1,0,1265,2482,41.6,4,No,No
+CUST20494,69,Male,South,66,Two year,Fiber optic,Electronic check,Yes,No,Yes,Yes,No,2,0,1,1245,77273,58.2,3,Yes,No
+CUST20495,54,Other,East,31,One year,DSL,Electronic check,No,Yes,Yes,No,Yes,2,2,2,1111,32460,31.6,1,No,No
+CUST20496,18,Male,South,71,Month-to-month,DSL,Credit card,No,Yes,No,No,Yes,1,1,1,1163,80390,14.3,4,No,Yes
+CUST20497,26,Female,South,62,Month-to-month,No internet,UPI,Yes,Yes,No,Yes,Yes,2,1,1,1007,61543,32.9,1,No,No
+CUST20498,68,Male,East,2,Month-to-month,Fiber optic,Bank transfer,No,Yes,No,No,No,1,1,0,1097,2088,23.5,5,No,Yes
+CUST20499,31,Male,East,1,Month-to-month,DSL,UPI,No,Yes,Yes,Yes,Yes,0,0,1,1213,1103,14.8,1,No,Yes
+CUST20500,19,Female,South,23,Month-to-month,Fiber optic,Credit card,No,No,No,Yes,Yes,2,0,0,1426,31131,39.9,5,Yes,No
+CUST20501,54,Male,East,4,Two year,Fiber optic,Bank transfer,Yes,Yes,Yes,Yes,No,0,0,1,1113,4178,41.8,4,Yes,No
+CUST20502,18,Female,East,63,Two year,DSL,Bank transfer,No,Yes,Yes,No,Yes,0,0,2,995,60746,33.6,4,No,Yes
+CUST20503,37,Female,North,53,One year,DSL,Bank transfer,Yes,No,No,Yes,No,0,0,1,1076,51591,66.9,1,Yes,No
+CUST20504,69,Male,West,40,One year,No internet,Credit card,No,Yes,Yes,Yes,No,1,0,1,784,31006,32.5,4,No,Yes
+CUST20505,49,Female,West,42,Two year,Fiber optic,Credit card,No,No,Yes,Yes,Yes,4,0,0,1124,42943,63.4,5,Yes,No
+CUST20506,67,Male,South,64,Month-to-month,Fiber optic,Electronic check,No,No,Yes,Yes,Yes,1,2,0,1351,80913,37.0,2,No,No
+CUST20507,40,Female,West,14,Month-to-month,DSL,Electronic check,No,No,No,No,Yes,3,1,2,1135,14378,23.5,3,No,Yes
+CUST20508,64,Female,West,42,Two year,DSL,Electronic check,Yes,Yes,No,No,Yes,2,1,1,936,38753,34.3,1,No,No
+CUST20509,38,Male,East,67,One year,DSL,Bank transfer,Yes,Yes,Yes,Yes,Yes,3,0,0,1086,69265,25.2,1,No,No
+CUST20510,41,Female,North,35,Month-to-month,Fiber optic,Electronic check,No,No,Yes,No,Yes,3,1,0,1316,46271,45.6,5,No,Yes
+CUST20511,43,Female,South,19,One year,No internet,Electronic check,No,Yes,Yes,Yes,No,2,0,3,941,18166,37.2,3,No,Yes
+CUST20512,56,Male,East,21,Month-to-month,DSL,Bank transfer,No,No,Yes,Yes,Yes,1,0,1,1262,25957,57.7,3,Yes,No
+CUST20513,19,Male,West,46,One year,DSL,Credit card,Yes,No,Yes,No,Yes,1,0,0,893,37430,90.9,5,Yes,No
+CUST20514,52,Male,South,37,Month-to-month,DSL,UPI,No,No,No,No,Yes,1,0,1,1059,38803,40.6,4,No,No
+CUST20515,53,Male,West,3,Month-to-month,DSL,UPI,No,No,Yes,Yes,Yes,0,0,1,1221,3444,51.0,4,No,No
+CUST20516,55,Female,South,60,Two year,DSL,UPI,Yes,No,Yes,Yes,Yes,3,1,1,944,53927,32.6,1,Yes,Yes
+CUST20517,67,Male,West,4,Month-to-month,DSL,Credit card,No,Yes,No,No,Yes,2,1,1,1152,4501,88.4,1,Yes,Yes
+CUST20518,26,Male,West,44,Month-to-month,DSL,Bank transfer,Yes,Yes,Yes,Yes,Yes,4,2,1,1098,45397,40.9,3,No,No
+CUST20519,53,Male,North,63,Month-to-month,DSL,Credit card,Yes,No,No,Yes,Yes,5,0,0,1123,70584,47.7,5,No,No
+CUST20520,28,Male,East,18,One year,DSL,UPI,No,Yes,Yes,Yes,No,1,0,2,1249,20944,26.7,1,No,Yes
+CUST20521,59,Male,North,31,Month-to-month,No internet,Bank transfer,No,No,No,Yes,Yes,1,0,1,776,23512,30.4,5,No,No
+CUST20522,38,Female,West,20,Month-to-month,Fiber optic,UPI,No,No,No,Yes,No,2,1,0,1364,27821,33.0,3,No,Yes
+CUST20523,48,Female,East,27,One year,Fiber optic,Electronic check,Yes,Yes,No,Yes,Yes,2,1,0,1143,28418,48.6,2,No,Yes
+CUST20524,24,Male,North,54,Month-to-month,Fiber optic,UPI,No,Yes,No,Yes,No,2,0,0,1546,82019,36.3,4,No,No
+CUST20525,52,Female,East,61,Month-to-month,Fiber optic,Electronic check,No,Yes,Yes,No,Yes,2,1,0,1410,86223,39.4,3,No,Yes
+CUST20526,35,Male,North,14,One year,DSL,UPI,Yes,No,Yes,No,No,1,1,0,972,13343,14.4,5,No,No
+CUST20527,40,Female,West,39,One year,DSL,UPI,Yes,Yes,Yes,Yes,Yes,1,0,2,1018,39382,52.7,1,No,Yes
+CUST20528,66,Male,West,59,Two year,Fiber optic,Electronic check,No,No,No,No,No,1,1,0,1101,66154,33.6,3,Yes,Yes
+CUST20529,67,Female,North,71,Month-to-month,Fiber optic,Credit card,Yes,No,Yes,Yes,No,5,2,1,1607,111001,27.5,3,No,Yes
+CUST20530,68,Male,East,57,Month-to-month,Fiber optic,Electronic check,No,Yes,No,No,No,1,0,0,1230,65499,41.0,2,No,No
+CUST20531,69,Female,North,11,Two year,No internet,UPI,Yes,Yes,No,Yes,Yes,3,1,1,764,7573,25.0,1,Yes,No
+CUST20532,66,Female,North,46,Month-to-month,Fiber optic,UPI,Yes,Yes,Yes,Yes,Yes,1,0,0,1487,67406,41.8,1,Yes,No
+CUST20533,49,Male,North,51,Two year,Fiber optic,UPI,Yes,Yes,No,Yes,Yes,0,0,1,1153,54250,44.3,4,Yes,No
+CUST20534,20,Female,East,45,One year,Fiber optic,Bank transfer,No,Yes,No,Yes,Yes,0,0,1,1313,58610,28.0,1,Yes,No
+CUST20535,32,Male,East,9,One year,No internet,Electronic check,No,Yes,No,Yes,Yes,2,1,3,1032,8589,53.0,5,Yes,Yes
+CUST20536,28,Female,South,17,Month-to-month,DSL,Credit card,Yes,No,No,No,No,2,2,1,992,16294,2.0,3,No,Yes
+CUST20537,49,Male,South,59,One year,Fiber optic,Electronic check,No,Yes,No,No,No,0,1,4,1076,64688,55.7,5,No,No
+CUST20538,48,Male,East,45,Month-to-month,DSL,UPI,No,No,Yes,No,Yes,3,0,1,1242,54931,46.6,3,No,No
+CUST20539,30,Female,East,36,One year,Fiber optic,UPI,Yes,Yes,Yes,Yes,Yes,2,0,2,1443,47516,51.9,5,Yes,Yes
+CUST20540,64,Male,South,18,One year,Fiber optic,UPI,Yes,Yes,No,No,Yes,1,1,0,1242,21433,35.4,2,No,No
+CUST20541,32,Female,West,23,Two year,Fiber optic,Credit card,No,Yes,No,Yes,Yes,2,0,0,1054,21967,43.9,5,No,No
+CUST20542,25,Male,East,47,Month-to-month,DSL,Bank transfer,Yes,Yes,Yes,Yes,Yes,2,2,0,1296,57925,54.6,1,No,Yes
+CUST20543,30,Female,North,29,Month-to-month,Fiber optic,Electronic check,No,No,No,No,Yes,4,0,0,1314,36621,29.2,5,No,Yes
+CUST20544,20,Male,East,48,Month-to-month,DSL,UPI,No,No,No,No,Yes,3,0,0,1067,50777,51.6,5,No,Yes
+CUST20545,61,Male,East,68,One year,DSL,Electronic check,No,Yes,No,Yes,Yes,3,1,2,1181,75219,21.9,4,No,No
+CUST20546,66,Male,South,54,Month-to-month,DSL,Bank transfer,No,Yes,No,No,Yes,1,0,1,1021,51135,52.6,3,No,Yes
+CUST20547,37,Female,East,53,Month-to-month,Fiber optic,Bank transfer,Yes,No,No,No,No,3,1,0,1214,58063,54.0,2,Yes,No
+CUST20548,54,Female,East,2,Month-to-month,Fiber optic,UPI,No,Yes,No,Yes,Yes,0,0,2,1359,2583,16.1,2,No,Yes
+CUST20549,32,Female,East,41,One year,Fiber optic,UPI,No,Yes,Yes,Yes,No,0,0,0,1335,54092,38.7,5,Yes,No
+CUST20550,25,Male,East,49,Month-to-month,DSL,Bank transfer,No,No,No,Yes,Yes,2,0,2,1209,56023,47.0,5,Yes,No
+CUST20551,18,Female,South,42,Month-to-month,DSL,Credit card,No,No,Yes,No,Yes,4,0,0,1050,44697,33.8,4,No,Yes
+CUST20552,19,Male,North,43,One year,DSL,UPI,No,No,No,No,Yes,1,0,1,936,37283,21.8,3,No,No
+CUST20553,18,Female,East,17,One year,DSL,UPI,No,No,No,No,Yes,3,0,0,1125,19257,44.8,3,No,Yes
+CUST20554,58,Male,East,16,Month-to-month,DSL,Bank transfer,No,Yes,No,No,No,1,0,1,1209,19328,49.1,5,Yes,No
+CUST20555,29,Female,North,8,Two year,Fiber optic,Bank transfer,Yes,No,No,No,Yes,1,1,1,1196,9575,27.6,2,Yes,No
+CUST20556,61,Other,North,20,Two year,Fiber optic,Credit card,No,Yes,No,No,Yes,0,0,0,1057,20678,35.2,2,No,No
+CUST20557,18,Male,East,70,One year,DSL,Bank transfer,No,Yes,Yes,Yes,Yes,0,0,0,1116,72095,72.7,3,Yes,No
+CUST20558,22,Female,West,37,One year,DSL,UPI,Yes,Yes,Yes,Yes,Yes,2,0,1,1103,38167,41.3,5,No,No
+CUST20559,23,Male,East,66,Month-to-month,Fiber optic,UPI,Yes,No,Yes,Yes,Yes,2,1,1,1427,90455,55.6,2,Yes,No
+CUST20560,20,Female,West,7,Month-to-month,No internet,Credit card,No,No,Yes,No,No,4,0,1,919,5860,47.7,4,No,Yes
+CUST20561,34,Female,North,68,One year,Fiber optic,Bank transfer,Yes,No,No,No,Yes,0,0,2,1273,81090,25.6,3,No,No
+CUST20562,46,Female,West,42,One year,Fiber optic,UPI,No,No,No,No,No,1,0,1,1362,58121,45.0,4,No,Yes
+CUST20563,38,Female,West,4,One year,Fiber optic,Credit card,No,Yes,Yes,Yes,No,2,0,1,1371,5073,45.6,2,No,No
+CUST20564,32,Male,East,52,Month-to-month,DSL,Credit card,Yes,Yes,No,No,Yes,1,1,1,1239,64952,31.9,4,No,Yes
+CUST20565,60,Male,North,56,Month-to-month,No internet,UPI,No,No,Yes,Yes,No,0,1,2,952,50671,33.2,2,Yes,No
+CUST20566,62,Male,East,12,One year,No internet,UPI,No,Yes,Yes,Yes,Yes,1,1,2,971,10928,28.8,4,No,No
+CUST20567,21,Female,North,69,Month-to-month,No internet,Electronic check,No,No,No,No,Yes,2,0,1,858,54482,67.0,5,Yes,Yes
+CUST20568,37,Male,South,14,Two year,DSL,Credit card,Yes,No,No,No,Yes,1,1,1,918,11667,41.4,5,No,Yes
+CUST20569,61,Female,West,50,Month-to-month,Fiber optic,Electronic check,Yes,No,No,Yes,No,2,0,1,1397,66833,65.3,4,Yes,No
+CUST20570,63,Male,South,48,Two year,DSL,UPI,No,Yes,Yes,No,Yes,0,0,1,927,40792,28.6,1,Yes,No
+CUST20571,41,Male,North,26,Month-to-month,Fiber optic,Electronic check,Yes,Yes,Yes,No,Yes,1,0,2,1395,33520,8.4,1,No,No
+CUST20572,70,Male,South,41,Two year,No internet,Electronic check,No,No,No,Yes,No,1,0,0,776,28922,23.3,2,No,No
+CUST20573,53,Male,South,54,One year,DSL,Electronic check,No,Yes,No,Yes,No,0,0,0,1066,53477,24.0,2,No,No
+CUST20574,59,Female,East,49,Two year,DSL,Electronic check,Yes,No,Yes,Yes,Yes,0,0,0,1202,58708,84.4,3,No,No
+CUST20575,46,Male,East,27,One year,No internet,Credit card,Yes,Yes,No,Yes,Yes,1,1,2,914,25336,53.9,1,No,No
+CUST20576,33,Male,East,28,Month-to-month,DSL,Credit card,No,No,Yes,Yes,No,4,0,1,1114,29838,60.1,5,No,Yes
+CUST20577,47,Male,North,59,One year,DSL,Electronic check,No,No,No,No,No,1,1,1,1131,61431,49.5,2,No,Yes
+CUST20578,55,Male,South,5,Two year,DSL,Credit card,Yes,Yes,Yes,No,No,1,1,0,1099,5217,32.8,5,No,No
+CUST20579,53,Female,East,46,Month-to-month,Fiber optic,Bank transfer,No,Yes,Yes,No,Yes,2,0,1,1237,54900,32.6,3,Yes,No
+CUST20580,67,Male,East,28,One year,DSL,Electronic check,Yes,No,No,Yes,Yes,0,1,1,1158,29700,32.0,3,No,No
+CUST20581,29,Female,North,5,One year,Fiber optic,Electronic check,Yes,No,No,No,No,0,1,1,1113,5274,58.5,1,No,No
+CUST20582,35,Female,South,64,Month-to-month,Fiber optic,Credit card,Yes,Yes,No,No,Yes,0,0,1,1323,85499,27.8,3,No,No
+CUST20583,20,Male,East,58,Month-to-month,Fiber optic,Electronic check,Yes,Yes,Yes,Yes,Yes,3,1,1,1361,76321,53.3,5,Yes,Yes
+CUST20584,49,Female,South,7,Month-to-month,Fiber optic,Credit card,No,No,No,Yes,Yes,1,0,1,1370,9108,39.3,1,No,Yes
+CUST20585,32,Male,South,1,Month-to-month,Fiber optic,Bank transfer,Yes,Yes,No,No,Yes,2,2,0,1373,1323,29.2,5,No,No
+CUST20586,48,Female,East,32,Month-to-month,Fiber optic,Electronic check,Yes,Yes,No,No,Yes,1,0,0,1284,38460,55.1,2,No,Yes
+CUST20587,67,Male,North,5,One year,Fiber optic,Electronic check,Yes,Yes,Yes,No,Yes,1,2,2,1303,6370,44.6,2,No,Yes
+CUST20588,34,Female,North,46,Month-to-month,DSL,Credit card,No,Yes,No,Yes,Yes,2,0,1,980,43623,59.1,1,No,No
+CUST20589,41,Male,South,71,One year,DSL,Electronic check,Yes,Yes,Yes,Yes,Yes,2,1,0,1016,74216,60.0,4,No,No
+CUST20590,40,Male,West,37,Month-to-month,DSL,UPI,Yes,Yes,Yes,Yes,Yes,1,3,1,1128,40130,49.1,2,Yes,No
+CUST20591,53,Female,East,39,Two year,Fiber optic,Bank transfer,No,No,No,No,Yes,3,1,0,1167,44790,40.5,5,Yes,No
+CUST20592,68,Male,South,51,Month-to-month,Fiber optic,UPI,Yes,Yes,No,Yes,No,1,1,2,1254,63400,63.1,1,No,No
+CUST20593,32,Male,West,11,Two year,Fiber optic,Credit card,No,No,No,No,Yes,0,0,2,1130,11914,55.7,2,Yes,No
+CUST20594,44,Female,East,23,Month-to-month,DSL,Credit card,No,No,Yes,Yes,Yes,0,0,1,1174,26034,81.1,4,No,No
+CUST20595,57,Female,North,17,One year,Fiber optic,Bank transfer,Yes,Yes,No,Yes,Yes,1,0,1,1468,24480,22.0,1,No,Yes
+CUST20596,65,Male,South,67,Month-to-month,DSL,UPI,Yes,Yes,Yes,Yes,Yes,1,4,2,1372,94643,59.9,4,No,No
+CUST20597,40,Male,West,25,Two year,DSL,Credit card,No,Yes,Yes,No,Yes,2,0,1,1063,26060,41.7,2,Yes,No
+CUST20598,18,Male,North,72,Month-to-month,DSL,Bank transfer,No,Yes,No,Yes,No,1,2,0,1304,92928,27.4,1,Yes,Yes
+CUST20599,64,Female,North,25,Two year,DSL,Credit card,No,No,Yes,Yes,No,4,0,1,1014,23639,41.5,2,No,Yes
+CUST20600,43,Male,North,7,Month-to-month,DSL,Electronic check,Yes,No,No,No,No,2,0,1,1180,7495,58.4,5,No,Yes
+CUST20601,30,Female,West,35,Month-to-month,Fiber optic,Credit card,Yes,Yes,No,Yes,No,3,0,0,1483,50834,48.6,1,No,No
+CUST20602,55,Female,North,28,Month-to-month,Fiber optic,Credit card,Yes,Yes,No,No,Yes,0,0,1,1316,36725,30.9,1,No,No
+CUST20603,18,Male,West,46,Month-to-month,DSL,Bank transfer,Yes,No,Yes,Yes,No,2,0,1,997,41479,40.1,3,Yes,No
+CUST20604,42,Male,East,10,One year,DSL,Credit card,No,No,No,No,No,3,1,4,956,9112,52.0,4,No,Yes
+CUST20605,30,Female,West,49,One year,DSL,Electronic check,No,Yes,No,Yes,No,3,0,0,1045,50946,44.8,3,No,Yes
+CUST20606,65,Female,South,32,Month-to-month,Fiber optic,Electronic check,No,Yes,Yes,No,Yes,1,0,0,1419,43133,50.1,4,Yes,No
+CUST20607,47,Female,South,28,Month-to-month,DSL,Bank transfer,Yes,No,No,No,Yes,0,2,1,1241,34499,43.6,1,Yes,No
+CUST20608,58,Female,North,45,One year,No internet,Bank transfer,No,Yes,No,Yes,Yes,2,0,3,876,40256,62.3,2,Yes,No
+CUST20609,48,Female,South,24,One year,Fiber optic,Credit card,Yes,No,No,Yes,No,1,1,1,1353,32096,45.9,2,Yes,No
+CUST20610,49,Male,West,72,Month-to-month,Fiber optic,Electronic check,Yes,Yes,No,Yes,Yes,0,2,0,1569,106423,34.7,5,No,No
+CUST20611,47,Male,East,43,Month-to-month,DSL,UPI,No,Yes,Yes,Yes,Yes,0,0,1,1171,47545,54.3,4,No,Yes
+CUST20612,63,Female,West,20,Month-to-month,Fiber optic,Electronic check,Yes,Yes,Yes,Yes,No,0,0,0,1416,25520,29.2,5,No,Yes
+CUST20613,64,Male,West,69,One year,DSL,Electronic check,No,No,Yes,No,Yes,0,0,0,961,64377,25.0,4,No,No
+CUST20614,29,Male,North,35,Month-to-month,DSL,Bank transfer,No,Yes,No,Yes,No,1,1,2,1154,38024,58.4,4,Yes,No
+CUST20615,43,Female,North,18,Two year,Fiber optic,UPI,Yes,Yes,No,No,Yes,0,0,1,1193,21108,18.6,3,Yes,Yes
+CUST20616,22,Female,East,12,Month-to-month,DSL,Bank transfer,No,No,No,Yes,Yes,0,0,1,1034,12682,81.9,1,No,No
+CUST20617,46,Male,North,58,Two year,Fiber optic,Credit card,Yes,Yes,Yes,No,Yes,0,0,1,1137,64340,36.9,4,No,No
+CUST20618,44,Male,South,59,One year,Fiber optic,Credit card,No,Yes,No,No,Yes,2,0,0,1114,65994,64.1,4,No,No
+CUST20619,30,Male,West,25,Month-to-month,Fiber optic,UPI,Yes,Yes,Yes,No,No,1,1,0,1115,27357,47.7,1,No,No
+CUST20620,27,Male,West,49,One year,DSL,Electronic check,Yes,Yes,Yes,No,Yes,1,0,0,958,45478,34.4,3,No,No
+CUST20621,36,Female,North,35,Two year,Fiber optic,UPI,Yes,No,Yes,Yes,Yes,1,0,0,1133,37136,48.6,2,Yes,No
+CUST20622,34,Female,West,68,One year,Fiber optic,Credit card,No,No,No,Yes,No,3,0,1,1238,77618,23.7,3,Yes,No
+CUST20623,28,Female,South,50,Month-to-month,Fiber optic,Credit card,No,No,No,Yes,No,2,2,1,1381,64212,22.8,1,No,Yes
+CUST20624,40,Female,North,20,Month-to-month,DSL,Credit card,No,Yes,No,Yes,Yes,1,0,0,1087,21350,31.6,1,No,No
+CUST20625,69,Female,South,41,Month-to-month,Fiber optic,Electronic check,No,Yes,No,Yes,Yes,1,1,1,1525,60248,64.2,1,No,Yes
+CUST20626,39,Female,South,59,One year,DSL,UPI,No,Yes,Yes,No,Yes,6,1,2,977,56904,51.3,4,Yes,No
+CUST20627,59,Male,South,8,One year,No internet,Electronic check,No,Yes,No,No,No,4,0,0,831,6534,52.7,3,No,No
+CUST20628,46,Male,West,59,Month-to-month,Fiber optic,Bank transfer,Yes,No,No,Yes,No,0,0,0,1239,68944,33.8,3,No,No
+CUST20629,33,Female,West,26,Two year,Fiber optic,UPI,No,Yes,Yes,Yes,Yes,1,0,1,1151,26960,35.2,2,No,Yes
+CUST20630,59,Female,East,26,One year,DSL,Electronic check,Yes,No,No,Yes,Yes,2,1,1,1159,30225,11.9,2,No,Yes
+CUST20631,63,Male,West,4,One year,No internet,Credit card,No,No,Yes,Yes,Yes,2,0,1,880,3219,44.3,1,No,Yes
+CUST20632,63,Female,West,7,Month-to-month,Fiber optic,UPI,No,Yes,No,No,No,2,0,0,1339,9574,43.7,3,No,Yes
+CUST20633,19,Male,East,54,Month-to-month,DSL,Electronic check,Yes,Yes,Yes,No,Yes,1,1,0,1269,69272,36.3,5,No,Yes
+CUST20634,29,Male,South,42,Month-to-month,Fiber optic,UPI,Yes,Yes,Yes,Yes,No,0,1,1,1659,67110,19.4,5,No,No
+CUST20635,43,Female,North,29,Month-to-month,Fiber optic,Electronic check,Yes,Yes,Yes,No,No,2,1,0,1175,31381,69.6,2,No,Yes
+CUST20636,50,Male,West,59,One year,DSL,Electronic check,Yes,No,No,Yes,No,3,0,0,1199,70055,42.9,4,No,No
+CUST20637,66,Female,East,31,Month-to-month,DSL,Credit card,No,No,No,No,No,3,1,0,1075,31983,31.1,4,No,Yes
+CUST20638,26,Male,South,28,Month-to-month,Fiber optic,Bank transfer,Yes,Yes,No,No,No,0,1,0,1328,35095,29.5,1,No,Yes
+CUST20639,19,Male,North,7,One year,DSL,UPI,Yes,No,Yes,Yes,No,1,0,1,1116,7968,73.1,3,No,No
+CUST20640,18,Female,East,19,Two year,No internet,Bank transfer,No,No,No,Yes,No,1,1,4,875,15667,45.7,3,No,No
+CUST20641,27,Female,West,9,Month-to-month,Fiber optic,Electronic check,No,Yes,No,No,Yes,2,1,1,1234,10243,43.3,3,No,Yes
+CUST20642,69,Female,East,57,One year,DSL,Bank transfer,No,Yes,No,No,Yes,1,1,1,921,49142,50.3,1,Yes,No
+CUST20643,66,Female,East,27,Month-to-month,Fiber optic,Bank transfer,No,No,Yes,Yes,Yes,2,1,0,1292,34619,55.9,4,Yes,No
+CUST20644,41,Female,North,34,Month-to-month,Fiber optic,UPI,No,No,Yes,Yes,Yes,1,1,0,1467,47671,59.6,1,No,Yes
+CUST20645,43,Male,West,38,One year,Fiber optic,Bank transfer,Yes,No,No,Yes,Yes,1,1,0,1446,55525,2.0,1,Yes,No
+CUST20646,66,Female,South,37,Month-to-month,No internet,UPI,No,Yes,Yes,No,Yes,0,0,2,840,29735,45.6,1,No,No
+CUST20647,45,Male,East,20,Two year,Fiber optic,Credit card,No,No,No,Yes,Yes,0,0,1,1216,22965,32.1,3,No,No
+CUST20648,63,Female,East,20,One year,DSL,UPI,Yes,No,No,Yes,No,2,0,0,1293,24497,39.0,2,Yes,No
+CUST20649,59,Female,South,4,One year,DSL,Bank transfer,Yes,No,Yes,Yes,Yes,3,1,1,1081,4115,40.8,4,No,No
+CUST20650,25,Female,East,64,Month-to-month,DSL,Electronic check,Yes,Yes,Yes,Yes,Yes,1,1,2,1484,92288,26.9,5,No,No
+CUST20651,66,Other,North,16,Month-to-month,Fiber optic,Electronic check,No,Yes,Yes,No,Yes,3,0,1,1244,18822,62.3,1,No,Yes
+CUST20652,58,Male,South,58,One year,No internet,Electronic check,Yes,No,Yes,No,Yes,1,0,1,826,44765,78.0,3,No,No
+CUST20653,66,Female,North,8,Month-to-month,DSL,Credit card,No,Yes,Yes,Yes,Yes,5,0,3,1011,7835,26.7,5,No,Yes
+CUST20654,45,Male,North,37,Month-to-month,No internet,Electronic check,Yes,No,No,Yes,Yes,3,0,3,977,33861,39.0,5,No,Yes
+CUST20655,39,Male,East,34,Two year,DSL,UPI,No,No,No,Yes,Yes,1,0,0,906,29607,20.7,2,No,No
+CUST20656,21,Male,West,10,One year,DSL,Electronic check,No,Yes,No,Yes,No,0,0,0,1109,10831,36.6,1,Yes,No
+CUST20657,44,Male,East,50,Two year,Fiber optic,Bank transfer,Yes,No,No,Yes,Yes,0,0,1,1254,60979,55.3,1,Yes,No
+CUST20658,54,Male,West,36,Month-to-month,Fiber optic,Electronic check,No,No,No,Yes,Yes,3,2,0,1373,49515,27.4,5,No,Yes
+CUST20659,35,Male,South,42,One year,Fiber optic,UPI,Yes,No,No,No,No,3,0,0,1200,47140,41.3,2,No,No
+CUST20660,52,Male,South,24,One year,DSL,Electronic check,No,No,No,Yes,Yes,2,0,1,1093,25485,45.1,1,No,Yes
+CUST20661,18,Male,North,26,Month-to-month,Fiber optic,Electronic check,Yes,Yes,No,Yes,No,3,1,0,1362,32561,27.3,3,Yes,Yes
+CUST20662,65,Female,West,29,One year,No internet,UPI,Yes,Yes,No,No,Yes,2,2,1,692,19240,42.7,3,Yes,No
+CUST20663,35,Female,South,36,One year,DSL,Credit card,Yes,Yes,No,Yes,Yes,1,0,0,1098,40360,66.1,1,No,No
+CUST20664,37,Male,East,34,One year,Fiber optic,UPI,No,Yes,Yes,Yes,Yes,2,0,1,1277,43552,15.2,2,No,No
+CUST20665,35,Female,East,55,Month-to-month,Fiber optic,Credit card,No,Yes,Yes,No,Yes,2,1,2,1296,64315,40.0,1,Yes,No
+CUST20666,53,Female,South,22,Month-to-month,Fiber optic,UPI,Yes,No,No,No,Yes,0,1,4,1278,25755,37.3,4,Yes,No
+CUST20667,42,Other,South,3,One year,Fiber optic,Credit card,No,Yes,Yes,Yes,Yes,0,0,0,1505,4186,38.9,2,No,No
+CUST20668,65,Male,East,25,One year,DSL,Electronic check,Yes,Yes,Yes,Yes,Yes,1,0,0,809,20372,35.4,4,No,No
+CUST20669,20,Female,South,26,Two year,DSL,Electronic check,Yes,No,No,Yes,Yes,1,2,1,1099,26651,43.9,5,No,Yes
+CUST20670,43,Female,South,24,One year,Fiber optic,Electronic check,No,Yes,No,No,Yes,0,0,0,1131,24705,65.6,5,Yes,No
+CUST20671,27,Female,South,7,Month-to-month,DSL,Credit card,Yes,No,No,No,Yes,0,0,3,1172,7592,44.6,3,No,Yes
+CUST20672,52,Female,West,70,Month-to-month,Fiber optic,Electronic check,Yes,Yes,Yes,Yes,Yes,0,0,1,1483,101745,29.3,5,No,Yes
+CUST20673,70,Female,East,6,Two year,Fiber optic,UPI,Yes,No,No,Yes,Yes,2,2,0,1136,6303,61.4,1,No,Yes
+CUST20674,33,Male,North,35,Month-to-month,DSL,UPI,No,Yes,No,Yes,No,1,0,0,1265,45581,12.8,2,Yes,Yes
+CUST20675,56,Female,South,37,One year,No internet,UPI,Yes,Yes,No,No,Yes,1,3,2,718,25811,25.9,4,No,No
+CUST20676,57,Male,South,13,Two year,DSL,Electronic check,No,No,Yes,Yes,Yes,1,0,0,1106,14119,32.7,3,No,No
+CUST20677,46,Female,South,68,Month-to-month,Fiber optic,Credit card,No,Yes,Yes,Yes,Yes,1,0,2,1289,84534,16.7,1,No,Yes
+CUST20678,21,Male,South,20,One year,DSL,Electronic check,No,No,Yes,Yes,No,1,2,3,1007,20426,19.5,4,Yes,No
+CUST20679,59,Male,South,49,One year,Fiber optic,Credit card,No,No,Yes,No,Yes,0,0,1,961,47103,44.7,3,Yes,No
+CUST20680,18,Male,East,50,One year,DSL,UPI,Yes,No,No,Yes,Yes,2,1,1,1186,53902,81.1,2,Yes,No
+CUST20681,38,Female,East,27,Month-to-month,Fiber optic,Electronic check,No,No,No,Yes,No,1,0,0,1471,40524,36.8,4,No,Yes
+CUST20682,35,Male,West,42,Month-to-month,Fiber optic,UPI,No,No,No,No,No,3,0,0,1287,53521,23.9,2,No,Yes
+CUST20683,20,Female,South,66,Month-to-month,Fiber optic,UPI,Yes,Yes,No,Yes,Yes,2,0,0,1488,99070,43.7,5,No,Yes
+CUST20684,58,Male,North,63,Month-to-month,DSL,Electronic check,Yes,Yes,Yes,Yes,Yes,1,2,3,1279,80311,58.7,3,No,No
+CUST20685,44,Male,South,69,One year,Fiber optic,Electronic check,No,Yes,No,No,Yes,2,0,0,1331,89183,27.0,1,No,Yes
+CUST20686,55,Female,North,10,Month-to-month,Fiber optic,Bank transfer,Yes,Yes,No,Yes,Yes,2,1,0,1454,14195,41.2,1,No,No
+CUST20687,18,Female,West,18,Month-to-month,Fiber optic,Electronic check,Yes,No,No,Yes,Yes,2,1,0,1341,21743,18.3,4,Yes,Yes
+CUST20688,65,Female,North,7,Two year,DSL,Credit card,Yes,No,Yes,Yes,Yes,0,0,0,1129,7483,10.7,3,Yes,No
+CUST20689,62,Female,West,48,Two year,Fiber optic,UPI,Yes,Yes,No,No,Yes,1,0,2,1390,65702,70.9,1,No,No
+CUST20690,25,Male,West,20,Month-to-month,Fiber optic,Credit card,No,Yes,No,Yes,No,2,2,0,1398,27755,78.5,1,No,No
+CUST20691,55,Male,South,38,Two year,No internet,Credit card,No,Yes,Yes,Yes,No,0,0,0,840,32489,26.0,4,Yes,No
+CUST20692,58,Male,West,53,Month-to-month,No internet,UPI,No,Yes,No,Yes,Yes,1,0,0,960,46998,36.7,5,No,Yes
+CUST20693,49,Female,East,14,Two year,DSL,UPI,No,Yes,Yes,Yes,Yes,1,0,1,1156,15303,24.0,5,Yes,No
+CUST20694,62,Male,North,56,One year,Fiber optic,UPI,No,Yes,Yes,Yes,No,1,2,1,1422,72400,28.4,5,Yes,No
+CUST20695,51,Female,East,68,Two year,Fiber optic,Electronic check,No,Yes,No,No,Yes,1,1,0,1164,78339,40.0,5,Yes,No
+CUST20696,24,Female,North,38,One year,Fiber optic,Bank transfer,No,Yes,Yes,Yes,Yes,1,0,1,1213,46972,34.8,4,No,No
+CUST20697,56,Female,East,61,One year,DSL,Electronic check,Yes,Yes,No,No,Yes,3,0,0,922,57589,45.2,1,No,Yes
+CUST20698,58,Male,South,49,One year,DSL,Bank transfer,Yes,Yes,No,Yes,Yes,0,0,1,1136,54787,57.5,1,Yes,No
+CUST20699,24,Female,North,20,One year,DSL,Credit card,Yes,Yes,Yes,Yes,Yes,4,0,0,1071,19918,51.4,2,Yes,Yes
+CUST20700,48,Male,South,33,One year,Fiber optic,Electronic check,No,Yes,Yes,Yes,Yes,3,1,4,1151,36094,41.6,1,No,Yes
+CUST20701,22,Male,East,22,Month-to-month,DSL,UPI,No,Yes,No,No,Yes,3,0,0,1306,26423,41.6,2,No,No
+CUST20702,42,Male,North,67,Two year,Fiber optic,Electronic check,No,Yes,Yes,No,Yes,2,2,0,1276,83267,35.8,4,Yes,No
+CUST20703,29,Female,North,4,One year,No internet,Electronic check,Yes,Yes,No,No,Yes,1,0,2,646,2522,35.1,1,Yes,No
+CUST20704,27,Male,East,3,Month-to-month,Fiber optic,Bank transfer,Yes,No,Yes,Yes,Yes,1,0,0,1254,3685,18.0,1,Yes,No
+CUST20705,36,Female,West,22,Month-to-month,DSL,Electronic check,No,Yes,No,Yes,Yes,2,0,1,1168,25321,52.1,1,Yes,Yes
+CUST20706,31,Female,South,37,Month-to-month,DSL,UPI,No,No,No,Yes,Yes,1,0,1,1148,38491,30.5,3,No,Yes
+CUST20707,44,Male,East,63,One year,Fiber optic,Bank transfer,Yes,Yes,No,Yes,Yes,1,1,0,1197,70621,44.6,4,No,No
+CUST20708,66,Male,South,32,Month-to-month,DSL,Electronic check,Yes,No,Yes,No,Yes,1,0,1,1193,39281,59.8,2,No,No
+CUST20709,42,Female,South,20,One year,Fiber optic,Electronic check,No,No,No,Yes,No,3,1,1,1299,23724,34.7,1,No,Yes
+CUST20710,53,Male,East,44,One year,Fiber optic,Electronic check,No,Yes,Yes,No,No,2,0,0,1328,58189,25.2,2,Yes,No
+CUST20711,34,Female,East,72,Month-to-month,DSL,UPI,No,Yes,No,Yes,Yes,0,0,1,1065,75240,10.5,4,No,No
+CUST20712,58,Male,West,63,One year,Fiber optic,UPI,Yes,Yes,No,No,Yes,2,0,3,1058,62701,40.5,4,Yes,No
+CUST20713,22,Male,North,63,Month-to-month,DSL,Credit card,Yes,Yes,No,Yes,Yes,2,1,1,1257,71845,45.9,5,No,No
+CUST20714,46,Female,West,23,One year,DSL,Electronic check,No,No,No,Yes,No,4,1,0,1157,25260,59.5,3,Yes,Yes
+CUST20715,30,Female,East,10,Two year,DSL,Credit card,No,Yes,Yes,No,Yes,4,1,1,1054,10230,3.7,3,Yes,Yes
+CUST20716,67,Male,West,57,Month-to-month,DSL,UPI,No,Yes,No,No,Yes,1,0,2,1034,54982,37.4,5,No,Yes
+CUST20717,41,Female,South,68,Month-to-month,Fiber optic,UPI,No,No,Yes,No,Yes,0,1,0,1111,75861,28.0,2,Yes,No
+CUST20718,45,Male,East,38,One year,DSL,Electronic check,Yes,No,No,No,No,2,0,0,1001,36655,59.7,1,No,Yes
+CUST20719,64,Female,West,29,Two year,Fiber optic,UPI,Yes,No,No,No,Yes,1,0,0,1141,31134,39.0,2,No,No
+CUST20720,39,Female,East,47,One year,No internet,UPI,Yes,Yes,No,Yes,No,1,0,1,911,42631,36.3,2,Yes,No
+CUST20721,69,Male,North,15,Month-to-month,No internet,Bank transfer,Yes,No,Yes,Yes,Yes,0,0,2,1086,15916,55.4,5,No,No
+CUST20722,28,Male,East,23,One year,DSL,Bank transfer,No,No,Yes,Yes,Yes,1,0,1,1153,25331,39.5,5,No,Yes
+CUST20723,41,Female,South,1,Month-to-month,DSL,Credit card,Yes,Yes,No,No,Yes,2,0,0,1207,1219,47.9,2,No,No
+CUST20724,27,Male,West,23,One year,DSL,Bank transfer,Yes,No,No,Yes,No,3,3,1,917,19641,39.5,4,No,Yes
+CUST20725,33,Male,East,54,Month-to-month,Fiber optic,Bank transfer,Yes,No,No,Yes,No,1,2,0,1330,64707,27.5,2,No,Yes
+CUST20726,55,Other,East,62,Month-to-month,Fiber optic,Credit card,No,Yes,Yes,No,Yes,2,2,0,1405,80488,57.4,1,Yes,No
+CUST20727,43,Female,South,13,One year,DSL,UPI,Yes,Yes,Yes,Yes,No,2,1,0,1285,16080,62.5,2,No,No
+CUST20728,44,Female,West,52,Month-to-month,No internet,UPI,No,No,No,No,Yes,2,0,0,874,42208,43.5,1,No,Yes
+CUST20729,20,Female,North,61,One year,Fiber optic,Electronic check,Yes,No,No,Yes,No,1,1,0,1271,75797,32.1,3,No,Yes
+CUST20730,68,Male,East,70,One year,DSL,UPI,No,Yes,No,No,No,2,2,0,1136,74064,16.5,5,Yes,No
+CUST20731,36,Female,West,9,One year,Fiber optic,UPI,Yes,Yes,No,No,Yes,0,0,0,1378,12595,36.4,5,Yes,No
+CUST20732,63,Female,West,41,Month-to-month,Fiber optic,Credit card,No,No,No,No,Yes,1,0,3,1621,63888,28.3,2,No,Yes
+CUST20733,49,Male,South,48,One year,DSL,Credit card,No,No,Yes,Yes,Yes,4,0,1,1324,60030,17.7,5,No,No
+CUST20734,25,Male,South,67,Month-to-month,Fiber optic,UPI,No,Yes,No,No,Yes,4,0,1,1412,91478,12.7,5,No,No
+CUST20735,60,Female,South,45,Two year,DSL,Bank transfer,No,No,No,Yes,Yes,0,1,0,1013,45276,38.7,5,No,No
+CUST20736,20,Female,North,11,Month-to-month,Fiber optic,Credit card,Yes,Yes,Yes,Yes,Yes,1,0,0,1458,14565,29.2,2,No,No
+CUST20737,63,Female,North,8,Month-to-month,Fiber optic,Credit card,Yes,No,Yes,Yes,Yes,2,0,2,1426,10447,44.0,5,No,Yes
+CUST20738,28,Male,North,66,Month-to-month,Fiber optic,Credit card,No,No,No,No,No,1,0,3,1308,83285,48.5,4,No,No
+CUST20739,27,Male,South,19,Month-to-month,No internet,Credit card,Yes,No,No,Yes,Yes,0,0,1,1085,20436,23.3,1,Yes,No
+CUST20740,25,Male,South,71,One year,No internet,Bank transfer,Yes,Yes,No,Yes,Yes,3,0,0,894,62051,38.0,4,No,No
+CUST20741,27,Male,North,7,One year,No internet,Electronic check,No,No,No,Yes,Yes,0,0,0,748,4874,83.0,4,No,Yes
+CUST20742,70,Female,West,36,One year,No internet,UPI,No,Yes,No,No,No,0,1,2,795,25796,17.9,1,Yes,No
+CUST20743,53,Male,East,31,Month-to-month,Fiber optic,UPI,No,No,No,No,No,0,0,0,1250,36054,42.3,2,No,No
+CUST20744,21,Male,East,13,Month-to-month,DSL,Electronic check,Yes,Yes,No,No,Yes,2,2,1,1275,15483,33.2,2,No,Yes
+CUST20745,24,Male,East,63,One year,Fiber optic,Credit card,No,Yes,Yes,Yes,Yes,0,1,0,1222,78929,38.0,1,No,No
+CUST20746,20,Female,West,25,One year,DSL,Bank transfer,Yes,No,No,Yes,Yes,1,2,0,1142,27038,39.0,3,Yes,Yes
+CUST20747,35,Male,North,55,Month-to-month,No internet,Electronic check,No,No,Yes,No,Yes,1,1,1,998,53470,57.2,5,Yes,No
+CUST20748,61,Female,South,24,Month-to-month,DSL,UPI,No,Yes,No,Yes,Yes,0,2,0,1339,29827,59.2,4,Yes,No
+CUST20749,19,Female,South,52,One year,Fiber optic,Electronic check,No,No,No,No,Yes,1,0,0,1227,59312,39.0,3,No,Yes
+CUST20750,32,Male,South,15,Month-to-month,No internet,Electronic check,No,No,Yes,Yes,No,0,3,1,945,13614,61.5,3,Yes,Yes
+CUST20751,30,Female,South,34,Month-to-month,DSL,UPI,No,No,No,Yes,Yes,2,0,1,1326,43735,62.2,3,Yes,No
+CUST20752,46,Male,West,39,One year,DSL,Bank transfer,No,Yes,No,No,Yes,2,0,2,911,36336,38.7,2,No,No
+CUST20753,68,Male,South,22,Month-to-month,DSL,Electronic check,No,Yes,No,Yes,No,3,0,0,1401,27745,70.8,5,No,No
+CUST20754,34,Female,West,63,Month-to-month,DSL,Bank transfer,No,No,No,No,No,1,0,0,1061,61128,46.3,4,No,Yes
+CUST20755,52,Female,North,21,Month-to-month,DSL,Credit card,No,Yes,No,Yes,Yes,1,1,0,938,18964,50.0,5,Yes,No
+CUST20756,45,Male,East,36,One year,DSL,Bank transfer,Yes,No,No,Yes,Yes,2,1,3,1168,38747,16.5,5,Yes,No
+CUST20757,40,Male,East,45,Month-to-month,Fiber optic,UPI,Yes,No,No,No,No,4,0,1,1393,59060,16.1,3,No,No
+CUST20758,41,Male,South,57,Two year,No internet,Bank transfer,No,No,Yes,No,Yes,3,0,0,783,44886,57.7,3,No,No
+CUST20759,32,Female,North,10,Month-to-month,Fiber optic,UPI,No,No,Yes,Yes,No,0,0,0,1457,14230,21.4,1,No,Yes
+CUST20760,20,Female,West,40,Month-to-month,DSL,UPI,No,Yes,Yes,No,Yes,0,0,0,968,36194,60.7,1,No,No
+CUST20761,63,Female,East,69,Month-to-month,No internet,Credit card,Yes,No,Yes,No,Yes,0,1,1,945,65518,47.2,3,No,No
+CUST20762,39,Other,West,20,One year,DSL,Credit card,Yes,Yes,Yes,No,Yes,0,1,1,1178,22188,65.1,3,Yes,No
+CUST20763,63,Female,West,21,Month-to-month,DSL,UPI,No,Yes,No,No,No,5,0,0,1242,25318,54.7,5,No,No
+CUST20764,68,Female,North,13,Month-to-month,Fiber optic,Electronic check,No,No,Yes,No,Yes,0,1,0,1502,18218,71.7,5,Yes,No
+CUST20765,63,Male,North,27,Month-to-month,Fiber optic,UPI,No,No,Yes,No,Yes,2,0,2,1377,33890,34.0,2,No,No
+CUST20766,29,Female,East,66,Month-to-month,No internet,Credit card,Yes,No,No,No,Yes,3,1,0,903,53710,32.0,4,No,No
+CUST20767,20,Female,South,38,One year,DSL,Electronic check,Yes,No,No,Yes,No,1,0,0,1174,40849,31.0,2,No,No
+CUST20768,34,Female,East,3,Month-to-month,DSL,Credit card,No,No,Yes,No,Yes,1,1,2,1302,3907,44.8,4,No,Yes
+CUST20769,40,Male,North,68,Month-to-month,DSL,Credit card,No,Yes,Yes,Yes,Yes,0,0,0,1264,79041,57.3,3,Yes,No
+CUST20770,53,Female,East,54,Month-to-month,DSL,Bank transfer,Yes,Yes,No,Yes,Yes,1,1,0,1195,58166,57.8,3,No,Yes
+CUST20771,34,Male,West,26,Month-to-month,DSL,Electronic check,No,No,No,No,Yes,5,0,0,1125,27401,52.2,2,No,Yes
+CUST20772,18,Female,East,11,One year,Fiber optic,Bank transfer,Yes,No,No,Yes,Yes,5,1,1,1273,14172,27.5,3,Yes,Yes
+CUST20773,35,Female,South,43,Two year,Fiber optic,Bank transfer,Yes,Yes,Yes,Yes,Yes,2,1,0,1164,50942,48.7,4,No,No
+CUST20774,34,Male,South,38,Month-to-month,Fiber optic,Credit card,Yes,No,Yes,Yes,Yes,0,1,3,1406,53305,30.0,3,No,Yes
+CUST20775,44,Female,East,51,One year,DSL,UPI,No,Yes,Yes,Yes,Yes,1,2,2,1212,56955,16.9,4,Yes,No
+CUST20776,49,Female,East,37,Month-to-month,Fiber optic,Electronic check,No,No,No,Yes,No,0,0,0,1483,55773,49.3,2,No,Yes
+CUST20777,42,Female,West,41,One year,No internet,Bank transfer,No,No,No,Yes,No,1,0,1,850,31464,38.8,3,Yes,Yes
+CUST20778,20,Female,West,10,One year,No internet,Bank transfer,No,Yes,Yes,Yes,Yes,1,1,2,837,8567,44.5,2,No,No
+CUST20779,41,Male,North,50,One year,DSL,UPI,No,No,No,Yes,Yes,1,0,0,1110,52557,34.7,4,No,No
+CUST20780,37,Female,South,42,Two year,No internet,Credit card,No,No,Yes,Yes,No,0,1,0,932,38753,53.2,1,Yes,No
+CUST20781,56,Male,North,28,Month-to-month,DSL,Electronic check,Yes,No,No,Yes,No,1,0,2,1134,30341,41.0,3,No,Yes
+CUST20782,23,Male,West,72,One year,DSL,UPI,No,Yes,Yes,Yes,No,1,1,0,1101,75077,71.9,2,Yes,No
+CUST20783,68,Female,North,3,One year,Fiber optic,Credit card,Yes,No,No,No,No,2,0,1,1018,2830,57.5,3,No,No
+CUST20784,53,Male,East,2,Month-to-month,Fiber optic,UPI,Yes,No,No,No,Yes,2,0,1,1306,2668,65.9,4,No,Yes
+CUST20785,23,Female,North,4,One year,Fiber optic,UPI,No,Yes,Yes,Yes,Yes,4,0,0,1236,4948,43.6,5,No,Yes
+CUST20786,59,Female,West,18,One year,Fiber optic,Credit card,No,No,No,Yes,No,2,1,0,1189,21116,17.6,4,No,No
+CUST20787,49,Male,West,32,Month-to-month,No internet,Electronic check,No,Yes,No,No,Yes,2,2,2,971,31636,55.4,1,Yes,Yes
+CUST20788,28,Male,West,72,Two year,Fiber optic,Electronic check,No,Yes,No,Yes,No,2,1,1,1280,84066,52.4,2,No,No
+CUST20789,23,Female,North,60,One year,DSL,UPI,Yes,Yes,No,Yes,Yes,1,0,1,1090,66498,39.7,1,No,No
+CUST20790,65,Male,South,6,Month-to-month,DSL,Bank transfer,Yes,No,No,Yes,No,0,1,3,1025,6108,29.4,2,No,Yes
+CUST20791,28,Male,East,26,Two year,Fiber optic,UPI,No,Yes,Yes,Yes,No,1,1,1,1359,33141,33.1,2,No,No
+CUST20792,39,Male,West,47,One year,Fiber optic,Bank transfer,No,No,No,No,No,1,0,0,1276,54658,46.4,4,No,No
+CUST20793,57,Male,North,8,Month-to-month,DSL,Bank transfer,Yes,Yes,No,No,Yes,2,0,0,1142,8421,23.3,3,Yes,No
+CUST20794,21,Male,South,41,Two year,DSL,Credit card,Yes,No,Yes,Yes,Yes,0,1,0,1121,46189,37.3,2,No,No
+CUST20795,46,Male,West,16,Month-to-month,DSL,Bank transfer,No,No,No,Yes,No,1,1,0,1270,19417,40.2,5,No,No
+CUST20796,36,Female,West,68,Month-to-month,DSL,Bank transfer,Yes,Yes,No,Yes,No,1,0,1,1214,82217,59.0,1,No,No
+CUST20797,61,Male,North,33,Month-to-month,No internet,Bank transfer,No,No,No,No,No,2,3,0,792,25937,30.3,1,No,Yes
+CUST20798,51,Male,East,26,One year,Fiber optic,Credit card,Yes,Yes,Yes,No,Yes,3,0,1,1102,25943,27.0,4,No,No
+CUST20799,44,Male,West,64,Two year,DSL,Credit card,No,No,Yes,Yes,No,1,2,0,934,57289,38.1,5,Yes,No
+CUST20800,35,Female,East,66,Two year,No internet,Electronic check,No,No,No,No,Yes,1,0,0,764,47913,14.0,1,No,No
+CUST20801,70,Male,South,40,One year,DSL,UPI,No,Yes,No,Yes,Yes,0,3,0,1033,41413,39.9,4,Yes,Yes
+CUST20802,32,Female,West,24,Month-to-month,Fiber optic,Electronic check,Yes,No,Yes,Yes,Yes,2,0,1,1413,32430,42.7,2,No,No
+CUST20803,31,Male,West,32,Month-to-month,DSL,Bank transfer,No,No,Yes,Yes,No,1,1,2,1133,35396,72.3,2,Yes,Yes
+CUST20804,21,Male,South,5,One year,Fiber optic,Credit card,No,Yes,No,Yes,No,2,1,2,1271,5729,57.9,1,Yes,No
+CUST20805,33,Female,West,72,Month-to-month,No internet,Credit card,Yes,No,No,Yes,Yes,1,0,1,912,65635,32.4,4,No,No
+CUST20806,57,Female,West,10,Month-to-month,No internet,UPI,No,No,No,Yes,No,1,1,0,903,8953,60.8,3,Yes,Yes
+CUST20807,49,Male,North,23,Month-to-month,DSL,Electronic check,Yes,Yes,No,Yes,Yes,3,0,1,1066,24934,45.0,4,No,No
+CUST20808,28,Female,South,51,Month-to-month,Fiber optic,Bank transfer,Yes,Yes,No,No,Yes,1,1,1,1334,67758,49.1,3,No,No
+CUST20809,61,Female,South,46,Two year,DSL,UPI,Yes,Yes,Yes,No,No,0,1,1,875,40177,60.1,5,Yes,No
+CUST20810,51,Male,West,37,Month-to-month,DSL,Credit card,Yes,No,No,No,No,1,3,0,1319,45799,43.1,5,No,Yes
+CUST20811,54,Male,South,56,Two year,DSL,Credit card,No,Yes,Yes,Yes,Yes,4,1,1,1152,61634,29.1,1,No,Yes
+CUST20812,57,Female,North,39,One year,DSL,Credit card,No,No,Yes,Yes,No,1,1,1,956,37905,32.9,2,Yes,No
+CUST20813,63,Female,East,60,One year,DSL,UPI,No,No,No,No,Yes,0,1,2,937,52786,40.5,1,Yes,Yes
+CUST20814,43,Male,North,61,Month-to-month,No internet,Electronic check,No,No,No,No,Yes,3,0,0,850,52210,57.6,4,No,Yes
+CUST20815,21,Male,North,36,Month-to-month,Fiber optic,Credit card,No,Yes,No,No,No,1,0,3,1262,42131,52.3,3,No,Yes
+CUST20816,44,Male,West,19,Month-to-month,Fiber optic,UPI,Yes,Yes,Yes,No,Yes,1,0,1,1270,23713,53.1,4,No,Yes
+CUST20817,61,Female,West,61,Month-to-month,No internet,Electronic check,No,No,Yes,Yes,Yes,0,0,0,937,53594,35.0,1,Yes,No
+CUST20818,49,Male,West,15,Month-to-month,DSL,Bank transfer,Yes,Yes,No,No,Yes,2,0,1,1150,15709,44.3,3,No,Yes
+CUST20819,53,Male,West,30,Month-to-month,DSL,UPI,No,No,Yes,Yes,No,1,3,1,1277,39378,38.8,5,Yes,No
+CUST20820,62,Female,North,72,Two year,No internet,Electronic check,Yes,Yes,No,No,No,1,0,0,896,65001,62.9,1,No,No
+CUST20821,67,Female,West,2,Month-to-month,DSL,Electronic check,No,Yes,Yes,Yes,Yes,0,1,1,1167,2278,52.0,4,No,Yes
+CUST20822,60,Male,North,47,Month-to-month,DSL,Credit card,Yes,No,Yes,Yes,Yes,3,0,0,1072,47414,75.3,3,Yes,No
+CUST20823,27,Female,East,4,Month-to-month,Fiber optic,UPI,Yes,Yes,Yes,Yes,No,1,2,1,1372,5336,48.7,3,No,Yes
+CUST20824,39,Male,North,61,One year,DSL,Electronic check,Yes,No,Yes,No,Yes,0,1,0,1078,64748,46.4,4,Yes,No
+CUST20825,21,Female,East,43,Month-to-month,Fiber optic,UPI,Yes,No,No,No,No,1,2,0,1257,54811,40.4,1,No,Yes
+CUST20826,45,Female,North,5,Two year,DSL,Electronic check,Yes,No,No,No,No,0,0,1,942,4321,55.2,2,No,Yes
+CUST20827,60,Male,South,11,One year,DSL,UPI,No,No,No,No,No,0,0,0,985,9992,49.8,1,No,No
+CUST20828,21,Male,North,58,Month-to-month,Fiber optic,Credit card,No,No,No,Yes,Yes,1,0,1,1381,72405,47.3,3,Yes,No
+CUST20829,19,Male,South,21,Month-to-month,DSL,UPI,No,No,No,Yes,No,2,3,0,1324,26414,53.9,2,Yes,No
+CUST20830,38,Male,West,24,Month-to-month,DSL,UPI,Yes,Yes,No,Yes,Yes,1,0,1,1188,27316,25.9,4,No,No
+CUST20831,57,Female,West,67,Month-to-month,DSL,UPI,No,No,No,Yes,Yes,2,0,1,1320,82021,10.5,3,Yes,Yes
+CUST20832,35,Female,West,51,One year,Fiber optic,UPI,Yes,No,Yes,Yes,No,1,2,2,1607,81287,2.0,3,No,Yes
+CUST20833,37,Male,East,8,One year,No internet,Credit card,No,No,No,No,No,3,0,1,954,7831,46.5,3,No,Yes
+CUST20834,45,Male,East,48,Month-to-month,Fiber optic,Bank transfer,No,No,No,Yes,Yes,4,0,1,1619,74931,59.0,3,No,Yes
+CUST20835,42,Female,South,65,Month-to-month,Fiber optic,Bank transfer,No,No,No,Yes,Yes,2,1,0,1363,86922,48.9,5,Yes,Yes
+CUST20836,50,Female,South,46,Month-to-month,Fiber optic,Bank transfer,Yes,No,No,Yes,Yes,3,0,1,1354,56595,64.7,2,No,No
+CUST20837,60,Female,North,6,One year,No internet,Credit card,No,Yes,No,No,Yes,2,0,0,791,4481,29.5,1,No,No
+CUST20838,58,Female,South,10,Month-to-month,Fiber optic,Bank transfer,Yes,No,No,Yes,No,1,0,0,1402,13628,44.9,5,No,Yes
+CUST20839,19,Female,West,36,Two year,Fiber optic,Credit card,Yes,Yes,Yes,Yes,Yes,2,1,0,1172,41932,61.4,1,No,No
+CUST20840,50,Female,West,21,Two year,DSL,Bank transfer,Yes,No,Yes,Yes,No,2,0,1,1150,23910,26.3,4,Yes,Yes
+CUST20841,70,Female,West,43,Month-to-month,Fiber optic,Electronic check,Yes,No,No,Yes,No,3,3,0,1575,62345,85.4,4,No,Yes
+CUST20842,22,Male,North,67,Month-to-month,No internet,UPI,Yes,Yes,No,Yes,Yes,2,1,1,1065,66425,24.8,4,No,No
+CUST20843,27,Female,East,2,Month-to-month,DSL,Electronic check,No,No,No,No,Yes,3,1,1,1132,2326,29.1,5,Yes,Yes
+CUST20844,52,Male,East,71,Month-to-month,DSL,Bank transfer,No,Yes,No,No,Yes,3,1,1,1259,83544,72.2,4,Yes,Yes
+CUST20845,29,Male,East,36,Month-to-month,DSL,Credit card,No,No,No,Yes,No,3,0,1,1141,37963,57.4,1,No,No
+CUST20846,30,Male,East,45,Month-to-month,Fiber optic,UPI,No,No,No,No,Yes,4,2,0,1444,62991,17.4,5,No,No
+CUST20847,59,Male,North,61,One year,DSL,UPI,No,Yes,No,Yes,Yes,1,1,0,1127,66344,13.7,5,No,No
+CUST20848,42,Female,West,44,Month-to-month,DSL,UPI,Yes,No,Yes,No,Yes,2,1,0,997,41667,34.6,4,No,No
+CUST20849,32,Female,East,31,Two year,DSL,Electronic check,No,No,No,No,Yes,1,0,3,935,29832,56.6,5,No,No
+CUST20850,24,Female,North,57,Two year,Fiber optic,Bank transfer,Yes,Yes,No,No,No,0,1,0,1211,66280,25.1,1,No,No
+CUST20851,29,Female,South,70,One year,DSL,Bank transfer,No,No,No,No,No,1,0,0,1166,80569,70.7,5,No,No
+CUST20852,53,Female,East,22,Month-to-month,DSL,Electronic check,Yes,Yes,No,No,Yes,1,0,3,1318,27497,29.4,3,No,Yes
+CUST20853,62,Male,South,19,Month-to-month,DSL,UPI,Yes,No,No,No,Yes,0,1,0,1232,23536,56.9,4,No,Yes
+CUST20854,32,Male,South,13,Month-to-month,No internet,Electronic check,No,No,No,Yes,Yes,0,1,1,1003,11844,25.5,3,No,Yes
+CUST20855,20,Male,North,61,Month-to-month,DSL,Electronic check,Yes,No,Yes,Yes,Yes,1,0,1,1311,79101,66.1,5,Yes,No
+CUST20856,31,Female,West,36,Two year,Fiber optic,Electronic check,No,Yes,Yes,Yes,Yes,2,0,1,1209,43979,27.1,3,No,No
+CUST20857,50,Male,East,35,One year,DSL,Credit card,Yes,No,No,No,Yes,4,1,0,1039,35231,30.5,1,No,No
+CUST20858,48,Male,East,23,One year,Fiber optic,Credit card,Yes,No,No,No,Yes,2,0,0,1012,23797,90.9,3,No,No
+CUST20859,37,Male,South,21,Month-to-month,DSL,Electronic check,Yes,No,No,Yes,Yes,1,1,0,1285,25018,52.3,5,Yes,Yes
+CUST20860,45,Female,East,5,Month-to-month,DSL,UPI,No,No,No,No,No,2,1,1,1087,5519,47.0,4,No,Yes
+CUST20861,55,Female,South,72,One year,Fiber optic,Electronic check,Yes,No,Yes,Yes,No,1,1,0,1405,94504,16.8,5,No,No
+CUST20862,25,Male,South,1,Month-to-month,No internet,Bank transfer,No,Yes,No,No,Yes,2,0,0,790,751,68.9,4,No,No
+CUST20863,55,Male,South,39,Month-to-month,DSL,Credit card,Yes,No,Yes,No,Yes,1,1,3,1126,40293,31.9,5,Yes,Yes
+CUST20864,65,Female,East,49,Month-to-month,DSL,Bank transfer,No,No,No,Yes,Yes,2,1,2,1282,58928,22.9,1,Yes,No
+CUST20865,48,Male,East,57,Month-to-month,No internet,UPI,Yes,No,Yes,No,Yes,2,1,2,919,48429,59.2,2,Yes,No
+CUST20866,35,Female,South,1,Month-to-month,No internet,Credit card,Yes,No,No,Yes,No,2,0,0,824,783,44.9,2,No,No
+CUST20867,56,Male,West,67,Month-to-month,No internet,Electronic check,Yes,Yes,Yes,Yes,Yes,3,0,0,1044,64755,43.9,3,Yes,No
+CUST20868,60,Male,South,2,Month-to-month,DSL,Electronic check,No,No,No,Yes,Yes,1,2,1,1159,2230,62.2,4,No,Yes
+CUST20869,24,Male,West,7,Month-to-month,DSL,Electronic check,No,Yes,No,No,No,4,2,1,996,6386,49.8,4,Yes,Yes
+CUST20870,22,Male,West,40,Two year,DSL,UPI,No,Yes,No,No,Yes,1,1,1,947,37726,41.3,1,No,No
+CUST20871,53,Female,West,1,Month-to-month,Fiber optic,Credit card,No,No,No,Yes,Yes,2,0,1,1386,1312,25.8,4,No,Yes
+CUST20872,43,Female,North,60,Month-to-month,Fiber optic,UPI,Yes,No,Yes,Yes,Yes,2,1,0,1245,70627,50.4,3,Yes,No
+CUST20873,34,Female,South,8,Month-to-month,DSL,Bank transfer,Yes,No,Yes,Yes,Yes,1,1,1,1332,10119,40.6,1,No,No
+CUST20874,37,Male,South,61,Month-to-month,Fiber optic,UPI,Yes,Yes,No,Yes,Yes,2,0,1,1445,86672,41.3,3,No,Yes
+CUST20875,35,Male,West,66,Month-to-month,Fiber optic,UPI,No,No,No,Yes,Yes,0,1,0,1536,101874,53.7,3,No,Yes
+CUST20876,51,Male,North,51,One year,DSL,UPI,Yes,Yes,Yes,No,Yes,1,4,0,981,47904,51.6,4,No,No
+CUST20877,59,Male,South,41,One year,DSL,UPI,Yes,Yes,No,Yes,Yes,0,1,0,1303,50275,65.8,4,No,Yes
+CUST20878,54,Male,South,46,Two year,No internet,Electronic check,Yes,No,No,Yes,Yes,0,3,1,676,29918,66.4,5,No,No
+CUST20879,18,Male,West,11,Two year,DSL,Bank transfer,Yes,No,No,Yes,Yes,0,1,2,1009,10651,44.9,2,No,No
+CUST20880,63,Female,West,56,Month-to-month,DSL,Electronic check,Yes,Yes,No,Yes,Yes,2,0,1,1124,64804,9.3,4,No,No
+CUST20881,62,Female,South,10,Month-to-month,Fiber optic,Bank transfer,No,No,No,Yes,No,2,0,0,1353,13703,48.6,5,No,Yes
+CUST20882,26,Male,West,17,Two year,Fiber optic,UPI,No,Yes,Yes,Yes,Yes,3,1,3,1260,21496,39.1,4,Yes,Yes
+CUST20883,51,Female,East,70,Month-to-month,Fiber optic,Bank transfer,No,Yes,Yes,Yes,No,0,1,0,1296,88520,72.1,1,No,No
+CUST20884,50,Female,South,48,Month-to-month,DSL,UPI,Yes,Yes,Yes,Yes,Yes,2,0,0,1085,47825,40.7,1,No,No
+CUST20885,67,Female,West,20,Two year,Fiber optic,Bank transfer,Yes,No,Yes,Yes,Yes,0,0,3,1116,22630,47.1,4,Yes,No
+CUST20886,30,Male,South,38,Month-to-month,DSL,Electronic check,Yes,Yes,Yes,Yes,Yes,2,0,0,1151,43986,49.6,5,No,No
+CUST20887,65,Female,East,69,Month-to-month,Fiber optic,Bank transfer,Yes,Yes,No,Yes,Yes,0,0,2,1385,98406,9.3,3,No,No
+CUST20888,51,Male,West,10,Two year,Fiber optic,Electronic check,No,No,Yes,Yes,Yes,1,0,0,1290,12121,54.0,1,Yes,No
+CUST20889,46,Female,North,7,Month-to-month,DSL,UPI,Yes,No,No,Yes,Yes,2,2,2,949,6722,20.0,5,No,Yes
+CUST20890,67,Female,East,18,Month-to-month,Fiber optic,UPI,No,Yes,Yes,No,Yes,2,0,2,1337,24015,9.0,5,No,Yes
+CUST20891,36,Female,South,54,Month-to-month,Fiber optic,Credit card,No,No,Yes,Yes,Yes,0,3,0,1489,73095,27.5,1,Yes,No
+CUST20892,31,Female,North,12,One year,No internet,Electronic check,No,No,Yes,Yes,Yes,2,0,2,830,9210,71.2,2,No,No
+CUST20893,18,Female,East,25,Month-to-month,Fiber optic,Bank transfer,No,No,No,Yes,No,1,0,0,1459,36851,50.1,3,Yes,Yes
+CUST20894,37,Female,East,13,Month-to-month,Fiber optic,Electronic check,No,Yes,Yes,Yes,Yes,2,0,1,1447,18692,24.6,2,No,Yes
+CUST20895,23,Female,North,41,One year,Fiber optic,UPI,Yes,Yes,No,Yes,Yes,1,1,0,1319,51448,35.6,1,Yes,No
+CUST20896,38,Male,South,43,Month-to-month,DSL,Electronic check,Yes,Yes,Yes,No,No,1,1,1,911,35304,44.7,4,Yes,No
+CUST20897,45,Male,North,46,Month-to-month,Fiber optic,Bank transfer,Yes,No,No,Yes,Yes,3,0,0,1282,60662,33.4,1,No,Yes
+CUST20898,32,Female,West,19,Month-to-month,Fiber optic,Electronic check,No,No,No,Yes,Yes,1,2,0,1479,26195,54.7,2,No,No
+CUST20899,40,Male,North,4,Month-to-month,Fiber optic,Credit card,No,No,No,Yes,Yes,1,0,1,1424,5501,72.6,3,No,No
+CUST20900,30,Male,South,16,Month-to-month,Fiber optic,UPI,Yes,Yes,No,No,Yes,0,0,0,1293,19036,58.0,5,No,No
+CUST20901,38,Male,West,70,Month-to-month,Fiber optic,Electronic check,Yes,No,No,Yes,Yes,4,0,2,1493,98980,39.0,4,Yes,Yes
+CUST20902,29,Male,West,66,Two year,Fiber optic,UPI,No,No,Yes,No,Yes,0,0,0,1186,76625,22.5,1,No,No
+CUST20903,66,Female,West,13,Month-to-month,DSL,UPI,No,No,No,Yes,No,2,0,0,1387,17418,44.8,3,Yes,Yes
+CUST20904,53,Other,North,7,Month-to-month,DSL,Credit card,No,No,Yes,Yes,Yes,1,1,1,1122,7120,48.5,3,No,Yes
+CUST20905,67,Female,South,9,Month-to-month,DSL,Bank transfer,Yes,No,No,Yes,Yes,1,0,1,1393,11381,28.2,4,Yes,No
+CUST20906,64,Male,North,37,Month-to-month,Fiber optic,Credit card,Yes,No,No,No,Yes,3,1,0,1335,45908,26.5,3,No,No
+CUST20907,32,Female,West,18,Month-to-month,Fiber optic,Electronic check,Yes,No,No,No,Yes,1,0,0,1515,27088,58.2,1,No,No
+CUST20908,68,Male,East,60,Month-to-month,DSL,Credit card,Yes,Yes,No,No,Yes,0,0,1,1116,62349,34.6,5,No,No
+CUST20909,62,Male,West,70,Month-to-month,Fiber optic,Electronic check,No,No,No,Yes,Yes,1,1,0,1411,100157,65.0,4,No,Yes
+CUST20910,47,Male,East,38,Two year,Fiber optic,Credit card,No,Yes,No,No,No,0,2,1,1165,42923,29.0,3,No,No
+CUST20911,69,Female,North,30,Month-to-month,Fiber optic,Electronic check,No,No,No,Yes,No,1,0,3,1521,41621,47.0,4,Yes,Yes
+CUST20912,40,Male,East,53,Month-to-month,DSL,Electronic check,Yes,Yes,No,Yes,Yes,1,0,1,1346,65505,27.6,4,No,No
+CUST20913,35,Female,North,7,One year,DSL,UPI,Yes,Yes,No,Yes,Yes,1,0,0,1185,7870,53.9,1,No,No
+CUST20914,25,Male,South,20,One year,DSL,UPI,Yes,Yes,No,No,Yes,0,0,0,986,18002,41.3,2,Yes,No
+CUST20915,62,Female,East,54,Two year,Fiber optic,Credit card,Yes,No,No,No,Yes,0,1,2,1342,65944,65.3,1,No,No
+CUST20916,22,Female,East,9,Month-to-month,DSL,Electronic check,Yes,No,Yes,Yes,Yes,2,0,1,1388,12308,42.9,2,Yes,Yes
+CUST20917,31,Male,North,13,Month-to-month,DSL,UPI,No,No,No,No,Yes,2,0,0,1049,13500,20.8,5,Yes,Yes
+CUST20918,66,Female,West,72,Month-to-month,Fiber optic,UPI,Yes,No,No,No,Yes,1,1,0,1266,92036,43.5,2,Yes,No
+CUST20919,55,Female,South,17,One year,No internet,Credit card,No,No,No,No,No,0,0,0,775,13329,52.4,5,Yes,Yes
+CUST20920,23,Other,North,20,Two year,DSL,Credit card,Yes,Yes,No,No,Yes,2,1,2,852,15602,55.7,3,Yes,No
+CUST20921,62,Female,South,60,Month-to-month,Fiber optic,Electronic check,No,No,Yes,No,No,1,1,2,1354,79223,47.0,1,No,No
+CUST20922,31,Male,South,32,One year,Fiber optic,Credit card,Yes,Yes,Yes,Yes,Yes,0,1,0,1534,48126,48.6,3,Yes,Yes
+CUST20923,51,Female,East,56,Month-to-month,Fiber optic,Electronic check,No,Yes,No,Yes,Yes,0,0,1,1301,67133,29.8,1,Yes,Yes
+CUST20924,41,Female,East,31,One year,Fiber optic,UPI,No,No,No,Yes,Yes,2,0,3,1427,44062,72.8,3,No,No
+CUST20925,25,Female,South,32,Month-to-month,DSL,Bank transfer,Yes,No,Yes,Yes,Yes,0,1,1,1199,36811,46.5,2,No,No
+CUST20926,33,Male,North,10,Month-to-month,DSL,Credit card,No,Yes,No,Yes,Yes,2,0,1,1336,12733,72.4,3,Yes,Yes
+CUST20927,54,Male,East,49,Month-to-month,DSL,Electronic check,Yes,No,Yes,Yes,Yes,2,0,1,1310,57871,49.1,1,No,No
+CUST20928,38,Female,East,12,Two year,Fiber optic,Electronic check,Yes,Yes,Yes,Yes,Yes,1,0,1,1188,13180,30.7,3,Yes,No
+CUST20929,51,Other,East,23,Month-to-month,Fiber optic,UPI,Yes,No,No,Yes,Yes,3,0,0,1414,30705,31.0,1,No,Yes
+CUST20930,61,Male,East,21,One year,Fiber optic,UPI,Yes,Yes,Yes,Yes,Yes,2,1,0,1465,28212,21.0,1,Yes,No
+CUST20931,32,Female,East,56,One year,Fiber optic,UPI,No,Yes,No,No,Yes,1,1,2,1201,67315,52.8,2,Yes,No
+CUST20932,35,Female,North,22,One year,DSL,Bank transfer,No,No,Yes,Yes,Yes,0,1,1,1131,23348,69.3,5,Yes,No
+CUST20933,52,Female,North,10,Two year,Fiber optic,UPI,Yes,No,Yes,Yes,No,2,1,1,1249,12252,46.1,4,No,Yes
+CUST20934,54,Male,East,27,Month-to-month,DSL,UPI,No,No,Yes,Yes,Yes,2,0,1,1209,33579,41.3,1,No,Yes
+CUST20935,31,Male,South,23,Month-to-month,DSL,Electronic check,No,Yes,No,Yes,Yes,2,1,1,1211,27577,71.3,3,Yes,Yes
+CUST20936,52,Male,North,45,Month-to-month,Fiber optic,Credit card,Yes,No,Yes,Yes,Yes,0,1,1,1193,50068,64.7,5,No,No
+CUST20937,22,Female,West,71,Month-to-month,Fiber optic,Electronic check,No,Yes,No,Yes,No,2,2,0,1305,88412,55.7,1,No,Yes
+CUST20938,31,Male,East,40,Month-to-month,No internet,UPI,No,Yes,No,Yes,Yes,0,1,1,984,37074,18.6,2,Yes,Yes
+CUST20939,21,Female,West,59,Month-to-month,DSL,Electronic check,No,No,Yes,Yes,Yes,0,1,1,1218,70537,49.4,5,No,Yes
+CUST20940,21,Female,North,49,One year,DSL,UPI,No,No,No,Yes,Yes,1,0,2,1028,51878,65.0,3,Yes,No
+CUST20941,54,Male,West,35,Month-to-month,Fiber optic,Bank transfer,Yes,No,No,No,Yes,0,0,0,1122,36243,48.7,3,No,Yes
+CUST20942,29,Female,West,32,Month-to-month,Fiber optic,Bank transfer,No,No,No,No,No,2,0,0,1323,41219,32.6,3,Yes,Yes
+CUST20943,53,Female,West,59,Month-to-month,Fiber optic,Credit card,No,No,Yes,Yes,Yes,1,0,1,1511,82300,40.2,5,No,Yes
+CUST20944,64,Female,North,1,Month-to-month,Fiber optic,Credit card,No,Yes,No,No,Yes,1,0,0,1391,1355,49.8,5,No,No
+CUST20945,39,Male,West,56,One year,Fiber optic,Electronic check,Yes,Yes,No,No,Yes,1,0,0,1164,60485,33.0,2,Yes,No
+CUST20946,36,Male,East,8,Month-to-month,DSL,Electronic check,No,No,Yes,Yes,Yes,1,1,0,1085,7970,35.2,5,Yes,No
+CUST20947,66,Female,North,28,Two year,Fiber optic,Electronic check,Yes,No,No,No,Yes,2,0,0,1325,34416,25.6,5,Yes,No
+CUST20948,50,Female,South,71,Month-to-month,Fiber optic,Electronic check,Yes,Yes,Yes,Yes,No,0,0,2,1441,103392,55.8,2,No,No
+CUST20949,66,Male,West,36,One year,DSL,UPI,No,No,Yes,No,Yes,0,1,1,1139,38697,19.0,5,No,No
+CUST20950,70,Female,North,48,One year,DSL,UPI,No,Yes,No,Yes,No,2,1,1,994,44953,22.0,5,No,No
+CUST20951,70,Female,South,13,Month-to-month,Fiber optic,Electronic check,Yes,Yes,No,No,No,3,0,1,1247,15176,13.5,3,No,Yes
+CUST20952,27,Female,South,59,One year,DSL,Bank transfer,No,Yes,No,Yes,Yes,2,1,1,1166,65560,67.6,4,No,No
+CUST20953,37,Female,West,55,Month-to-month,DSL,UPI,Yes,No,Yes,No,No,2,1,1,1005,56819,37.8,5,No,No
+CUST20954,70,Male,North,56,Month-to-month,Fiber optic,Electronic check,No,No,Yes,Yes,Yes,5,0,2,1218,64594,97.3,5,Yes,Yes
+CUST20955,29,Female,South,10,Month-to-month,DSL,UPI,No,Yes,Yes,Yes,Yes,1,1,0,1238,11439,41.9,1,Yes,No
+CUST20956,45,Male,North,16,Month-to-month,DSL,UPI,Yes,Yes,Yes,No,Yes,2,1,0,1062,17480,71.4,2,Yes,No
+CUST20957,49,Male,West,28,Month-to-month,DSL,UPI,No,No,Yes,Yes,No,1,0,1,1231,34844,39.3,2,Yes,No
+CUST20958,24,Male,North,57,Two year,Fiber optic,UPI,No,No,No,No,No,2,0,0,1304,71437,34.9,2,No,No
+CUST20959,51,Male,North,2,Month-to-month,Fiber optic,UPI,No,No,No,Yes,Yes,1,0,0,1432,2869,58.6,5,Yes,Yes
+CUST20960,47,Male,East,70,Month-to-month,Fiber optic,Electronic check,No,Yes,No,No,No,3,0,1,1369,93630,67.1,1,No,No
+CUST20961,37,Male,East,33,Month-to-month,No internet,UPI,Yes,Yes,No,No,Yes,3,1,0,1015,30693,29.7,2,No,No
+CUST20962,23,Female,North,39,Two year,Fiber optic,UPI,Yes,No,No,Yes,No,1,0,0,1147,41583,36.8,2,No,No
+CUST20963,21,Female,East,32,Month-to-month,Fiber optic,Electronic check,No,Yes,No,No,Yes,0,2,1,1214,38721,50.9,1,No,No
+CUST20964,45,Male,West,30,Month-to-month,DSL,Credit card,Yes,Yes,Yes,No,Yes,0,0,1,1097,33346,32.7,4,No,No
+CUST20965,58,Male,North,2,Month-to-month,Fiber optic,Credit card,No,Yes,No,No,Yes,1,1,1,1473,2941,71.3,1,Yes,No
+CUST20966,43,Female,East,34,One year,Fiber optic,Electronic check,No,No,Yes,No,Yes,1,0,2,1254,42190,25.0,2,Yes,No
+CUST20967,31,Female,West,45,Month-to-month,No internet,UPI,Yes,No,Yes,Yes,Yes,4,0,0,803,33491,48.7,3,No,No
+CUST20968,61,Male,West,10,One year,No internet,Credit card,No,Yes,Yes,Yes,Yes,1,0,2,638,6415,67.6,3,Yes,No
+CUST20969,53,Female,East,52,Month-to-month,DSL,Credit card,No,No,Yes,No,Yes,2,1,0,1200,60572,54.2,1,Yes,Yes
+CUST20970,35,Female,East,55,Month-to-month,DSL,UPI,No,No,Yes,Yes,No,2,1,1,1155,64394,33.1,2,No,Yes
+CUST20971,20,Female,East,54,Month-to-month,DSL,Credit card,Yes,Yes,No,No,Yes,2,0,1,1174,61238,38.7,3,Yes,No
+CUST20972,27,Male,East,51,One year,Fiber optic,Electronic check,Yes,No,Yes,Yes,Yes,0,0,2,1421,74391,42.4,5,Yes,No
+CUST20973,20,Female,South,69,Month-to-month,DSL,Bank transfer,No,No,No,Yes,Yes,1,2,0,1171,73993,2.0,4,Yes,No
+CUST20974,39,Female,East,6,Month-to-month,Fiber optic,UPI,No,No,No,No,Yes,0,0,0,1199,6653,42.8,2,Yes,No
+CUST20975,41,Male,North,68,Month-to-month,Fiber optic,Bank transfer,Yes,Yes,No,No,No,3,0,1,1443,100269,43.4,3,No,Yes
+CUST20976,31,Male,West,16,One year,DSL,Credit card,Yes,Yes,No,No,Yes,1,0,0,1146,17556,42.0,4,No,No
+CUST20977,67,Female,East,68,Month-to-month,Fiber optic,UPI,No,Yes,No,No,Yes,1,0,3,1397,88752,47.0,4,Yes,Yes
+CUST20978,70,Female,North,28,One year,Fiber optic,UPI,No,Yes,Yes,No,Yes,1,1,0,1156,30029,52.8,3,No,Yes
+CUST20979,64,Female,West,64,One year,DSL,Electronic check,No,Yes,No,Yes,Yes,1,1,2,988,64961,51.3,2,No,Yes
+CUST20980,64,Male,East,61,Month-to-month,DSL,UPI,No,No,No,Yes,Yes,1,2,0,1065,61275,39.8,5,No,Yes
+CUST20981,25,Male,North,7,Month-to-month,Fiber optic,Bank transfer,Yes,No,Yes,Yes,Yes,0,1,0,1359,9567,55.0,3,No,No
+CUST20982,62,Female,East,46,Two year,Fiber optic,Credit card,No,Yes,Yes,Yes,Yes,1,1,0,1107,49782,34.7,3,Yes,No
+CUST20983,43,Male,West,58,Two year,No internet,UPI,Yes,Yes,No,No,Yes,2,0,1,974,52571,33.7,2,Yes,No
+CUST20984,49,Male,East,44,Month-to-month,No internet,Credit card,Yes,No,Yes,Yes,Yes,0,1,1,995,42754,43.5,4,No,Yes
+CUST20985,31,Female,West,30,One year,DSL,Credit card,Yes,Yes,Yes,Yes,Yes,2,0,0,985,28037,40.4,4,Yes,No
+CUST20986,67,Male,West,41,One year,No internet,UPI,No,Yes,Yes,No,No,1,1,2,948,36521,10.8,4,Yes,No
+CUST20987,55,Female,West,19,One year,DSL,UPI,Yes,Yes,No,Yes,No,0,0,1,1226,22510,24.3,4,No,No
+CUST20988,26,Male,West,44,Month-to-month,Fiber optic,Electronic check,No,No,No,Yes,Yes,1,0,0,1626,64517,56.8,1,Yes,Yes
+CUST20989,40,Female,South,32,Month-to-month,Fiber optic,UPI,No,No,Yes,No,No,2,1,0,1165,37435,17.6,4,No,No
+CUST20990,55,Male,West,47,Month-to-month,DSL,Electronic check,Yes,No,Yes,Yes,No,0,0,4,1345,62977,42.5,2,No,Yes
+CUST20991,44,Female,North,35,Two year,Fiber optic,UPI,Yes,Yes,No,Yes,No,3,1,2,1280,44451,36.8,4,Yes,No
+CUST20992,45,Female,West,60,One year,DSL,UPI,No,Yes,No,No,Yes,2,0,0,1014,58644,32.3,4,No,No
+CUST20993,47,Female,North,3,One year,No internet,Credit card,No,No,No,No,Yes,4,0,2,852,2432,51.8,4,No,Yes
+CUST20994,42,Female,West,66,Month-to-month,DSL,Bank transfer,No,Yes,Yes,Yes,Yes,0,0,2,1381,90494,30.8,1,No,No
+CUST20995,24,Female,East,3,Month-to-month,Fiber optic,Bank transfer,Yes,No,Yes,Yes,Yes,1,0,0,1368,4158,11.7,2,No,Yes
+CUST20996,18,Male,South,42,Two year,Fiber optic,Bank transfer,No,Yes,No,No,Yes,1,1,1,1142,47171,52.7,2,No,No
+CUST20997,20,Other,West,25,Month-to-month,Fiber optic,UPI,Yes,Yes,No,No,Yes,0,2,1,1276,30780,30.7,5,No,No
+CUST20998,52,Female,East,48,Month-to-month,DSL,Credit card,Yes,No,Yes,No,No,1,0,3,1095,50685,47.1,3,No,No
+CUST20999,43,Female,West,71,One year,Fiber optic,UPI,No,No,No,No,Yes,1,0,1,1111,76662,75.5,3,No,No
+CUST21000,21,Male,South,42,Month-to-month,DSL,Bank transfer,No,No,Yes,Yes,No,1,2,0,1238,48296,29.5,1,No,Yes
